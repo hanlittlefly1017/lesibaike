@@ -4,7 +4,14 @@
 
 An AI-powered interactive encyclopedia for curious minds. Ask any question and get richly illustrated, explorable explanations generated in real-time.
 
-![Demo](static/generated/eb25090ea4a02996.png)
+### Home / 首页
+![Home](static/screenshots/home.png)
+
+### Text Reply / 文本回复
+![Answer](static/screenshots/answer.png)
+
+### Deep Explore / 深度探索
+![Explore](static/screenshots/explore.png)
 
 ---
 
