@@ -1,0 +1,91 @@
+{
+  "id": "19b92267df5905d0",
+  "imageUrl": "/static/generated/19b92267df5905d0.png",
+  "caption": "很多人以为最深的马里亚纳海沟是地表离地心最近的地方，实则它距地心约6366公里，比珠峰峰顶近21公里，却比北冰洋极点远13公里。这是因为地球是扁球体，自转让赤道向外凸起，高纬度区域天然更靠近地心。",
+  "parentId": null,
+  "parentClick": null,
+  "initialQuery": "马里亚纳海沟距离地心有多大的距离？",
+  "tab": "distance",
+  "lang": "zh",
+  "topicInfo": {
+    "title": "马里亚纳海沟距地心距离",
+    "en_title": "Distance from Mariana Trench to Earth's Core",
+    "subtitle": "深海地心距离小科普",
+    "summary": "约6366公里，比陆地近约21公里",
+    "tabs": [
+      {
+        "key": "distance",
+        "label": "距离小秘密",
+        "emoji": "📏",
+        "visual_description": "The illustration shows a cross-section of the Earth. The deepest dent on the outer ocean layer is the Mariana Trench. A clear annotation line stretches from the trench's bottom to the bright golden inner core, with a floating number sign next to it. The ocean is deep blue, crust is light brown, mantle is orange-red, core is shiny gold. Cool soft light illuminates the ocean area, while warm light radiates from the core. Semi-transparent scale lines run along the section edge, a zoom-in box marks the trench's shape, and several small amphipods are dotted around. The whole image uses watercolor texture with blue-orange contrasting tones.",
+        "features": [
+          {
+            "title": "核心数值",
+            "desc": "马里亚纳海沟最深处到地心的距离约为6366公里。"
+          },
+          {
+            "title": "对比参考",
+            "desc": "比珠穆朗玛峰顶到地心的距离近了约21公里哦。"
+          },
+          {
+            "title": "测量方法",
+            "desc": "科学家通过地震波探测结合卫星测绘算出这个数值。"
+          },
+          {
+            "title": "特殊地位",
+            "desc": "它是地表上离地心第二近的位置，第一是北冰洋极点。"
+          }
+        ]
+      },
+      {
+        "key": "measurement",
+        "label": "测测有多远",
+        "emoji": "🔬",
+        "visual_description": "This cartoon-style illustration features a cute scientist in diving suit standing next to a seismic wave detector, with wavy lines jumping on the screen. A simplified layered Earth model sits beside, with annotation line linking the trench to the core. Small icons of echo sounder, satellite, gravimeter float around. Warm soft top light covers the scene, background is light blue water texture with flat cartoon plus grain effect. A zoom-in box shows the path of seismic waves passing through strata, each tool has small function labels next to it.",
+        "features": [
+          {
+            "title": "回声测深",
+            "desc": "先用声呐测出马里亚纳海沟本身的深度约11公里。"
+          },
+          {
+            "title": "地层测算",
+            "desc": "再结合地震波测得的地壳、地幔厚度数据计算。"
+          },
+          {
+            "title": "形状修正",
+            "desc": "地球是扁球体，两极比赤道离地心近21公里哦。"
+          },
+          {
+            "title": "最终校准",
+            "desc": "结合卫星重力数据校准后得到精准的地心距离。"
+          }
+        ]
+      },
+      {
+        "key": "fun_facts",
+        "label": "超冷小知识",
+        "emoji": "🤯",
+        "visual_description": "This lovely comparison illustration has a little rabbit standing on the top of Mount Everest on the left, and a dumbo octopus staying in the Mariana Trench on the right. A semi-transparent line connects both points to the Earth's core in the middle, with numerical annotations on both sides. A small arrow marks the position of the Arctic Pole. The background is dreamy purplish blue starry sky, with soft light and marker-painting texture. Small annotation boxes with comparison values are dotted around to make content clear.",
+        "features": [
+          {
+            "title": "不是最近点",
+            "desc": "马里亚纳海沟并不是地表离地心最近的地方哦。"
+          },
+          {
+            "title": "冠军是谁",
+            "desc": "离地心最近的是北冰洋海床极点，比海沟近13公里。"
+          },
+          {
+            "title": "压扁的地球",
+            "desc": "地球自转让赤道鼓起来，高纬度地区离地心更近。"
+          },
+          {
+            "title": "脑洞小提问",
+            "desc": "从海沟挖洞到地心，比从陆地挖省20多公里力气哦。"
+          }
+        ]
+      }
+    ],
+    "caption": "很多人以为最深的马里亚纳海沟是地表离地心最近的地方，实则它距地心约6366公里，比珠峰峰顶近21公里，却比北冰洋极点远13公里。这是因为地球是扁球体，自转让赤道向外凸起，高纬度区域天然更靠近地心。"
+  }
+}

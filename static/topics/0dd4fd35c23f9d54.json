@@ -1,0 +1,81 @@
+{
+  "title": "莲雾",
+  "en_title": "Wax Apple",
+  "subtitle": "像小铃铛的热带水果",
+  "summary": "清甜多汁的特色热带水果",
+  "tabs": [
+    {
+      "key": "appearance",
+      "label": "脸蛋大揭秘",
+      "emoji": "🔔",
+      "visual_description": "A vibrant cross-section illustration of a whole pink wax apple next to a half-cut one, set against a soft mint green background. The whole fruit has smooth, glossy waxy skin dotted with tiny fresh water droplets, shaped like a little upside-down bell. The cut half shows fluffy white spongy flesh, small pale seeds clustered at the core. Warm golden side light highlights the skin's sheen, thin callout lines point to the skin, flesh, seed cavity, and tiny calyx on top, each with a tiny blank label for text annotation.",
+      "features": [
+        {
+          "title": "穿蜡质小外套",
+          "desc": "莲雾表皮有天然蜡质层，摸起来滑溜溜的，能帮它锁住水分保持新鲜。"
+        },
+        {
+          "title": "天生铃铛形状",
+          "desc": "成熟的莲雾底部宽、顶部窄，倒过来就像个圆滚滚的小铜铃，超可爱。"
+        },
+        {
+          "title": "颜色五花八门",
+          "desc": "常见的莲雾是粉红色的，还有深红、淡绿、奶白的品种，每个甜度都不一样哦。"
+        },
+        {
+          "title": "藏着小籽宝宝",
+          "desc": "莲雾中心的软芯里通常藏着2-3粒浅褐色的小籽，软软的不用特意吐掉。"
+        }
+      ]
+    },
+    {
+      "key": "taste",
+      "label": "美味小技巧",
+      "emoji": "😋",
+      "visual_description": "A cheerful picnic scene illustration, a checkered yellow gingham cloth is laid with three wax apple dishes: iced sliced wax apple sprinkled with plum powder, candied wax apple skewers dusted with sugar, and fresh squeezed light pink wax apple juice in a glass topped with a mint leaf. Bright natural sunlight filters through tree leaves casting dappled shadows, with warm yellow and soft pink as main tones. A small magnified inset shows the juicy texture of a bitten wax apple, with callout lines marking each dish's name.",
+      "features": [
+        {
+          "title": "洗干净直接啃",
+          "desc": "莲雾不用削皮，冲干净就能直接吃，咬一口脆爽多汁，像喝天然凉白开。"
+        },
+        {
+          "title": "撒梅粉更开胃",
+          "desc": "给切好的莲雾撒一点点话梅粉，酸甜碰撞的味道，吃了就停不下来。"
+        },
+        {
+          "title": "冷藏后超解腻",
+          "desc": "放冰箱冰1小时再拿出来吃，凉丝丝的，配火锅、烤肉特别解腻。"
+        },
+        {
+          "title": "还能做小甜品",
+          "desc": "把莲雾切丁加进酸奶、冰粉里，或者做成蜜饯，口感比果冻还Q弹。"
+        }
+      ]
+    },
+    {
+      "key": "funfacts",
+      "label": "冷知识彩蛋",
+      "emoji": "✨",
+      "visual_description": "A whimsical illustration of a mature wax apple tree in a tropical orchard, heavy with clusters of plump pink wax apples hanging from thick dark green branches. The background has soft blue sky and wispy white clouds, warm golden tropical sunlight falls on the glossy leaves and glossy fruits. A small cutaway inset shows the root system absorbing underground water, callout lines point to the 10-meter tall trunk, fruit clusters, broad leaves, and small white pre-fruiting flowers.",
+      "features": [
+        {
+          "title": "老家在热带",
+          "desc": "莲雾最早生长在马来西亚、印度尼西亚一带，是正儿八经的热带水果。"
+        },
+        {
+          "title": "越重越好吃",
+          "desc": "挑莲雾的时候拿在手里掂一掂，越沉的水分越多，口感也越甜。"
+        },
+        {
+          "title": "怕碰娇宝宝",
+          "desc": "莲雾的表皮很薄，轻轻一碰就会留下淤青，运输的时候要特别小心呵护。"
+        },
+        {
+          "title": "还能当小药",
+          "desc": "在台湾地区，人们会把莲雾煮冰糖喝，能缓解喉咙干痒，润润的超舒服。"
+        }
+      ]
+    }
+  ],
+  "caption": "莲雾又叫天桃、水蒲桃，是原产东南亚的热带水果，外形像圆滚滚的小铃铛，表皮带天然蜡质光泽，果肉清甜多汁几乎无酸。它既能直接鲜食，也可做成各式甜品，还有润喉降噪的小作用，是夏日超受欢迎的解暑小果子。"
+}

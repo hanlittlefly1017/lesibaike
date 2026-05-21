@@ -1,0 +1,81 @@
+{
+  "title": "海啸的诞生",
+  "en_title": "How Tsunamis Form",
+  "subtitle": "揭秘大海发怒的奥秘",
+  "summary": "多由海底地壳运动引发的巨大海浪",
+  "tabs": [
+    {
+      "key": "trigger",
+      "label": "海底的小动静",
+      "emoji": "🌍",
+      "visual_description": "Cross-section illustration of the ocean floor and sea surface. Two overlapping tectonic plates under the seabed are shown dislocated, with orange arrows marking their movement direction, and a magnified inset box highlighting the fault gap. Transparent blue shock waves spread upward from the fault to the sea surface, where a small initial swell forms. Sunlight slants down from the upper right, creating soft light beams through the water. White callout lines point to key parts: subducting plate, seismic shock, initial sea swell, seabed sediment. The overall tone is cool deep blue with warm orange accents for markings.",
+      "features": [
+        {
+          "title": "触发主因",
+          "desc": "90%以上的海啸都由海底地震引发，板块错位时会挤动上方的海水。"
+        },
+        {
+          "title": "其他诱因",
+          "desc": "海底火山爆发、山体滑坡甚至小行星撞海，也有可能触发海啸。"
+        },
+        {
+          "title": "初期征兆",
+          "desc": "海底震动发生后，海面首先会出现不正常的快速退潮或涨潮。"
+        },
+        {
+          "title": "能量传递",
+          "desc": "海啸的能量会以极快的速度在海洋里扩散，最远能跑上万公里。"
+        }
+      ]
+    },
+    {
+      "key": "process",
+      "label": "浪的狂奔旅程",
+      "emoji": "💨",
+      "visual_description": "Side view of the ocean across thousands of kilometers, showing the full path of a tsunami. On the left is the deep sea area, where the tsunami wave is low and wide, moving at 800km/h speed marked by a dashed speed line. On the right is the shallow coastal area, where the wave piles up higher and higher into a steep giant wall of water. Small callout boxes mark the wave height in different areas: 0.5m in deep sea, 30m near shore. The background is gradient blue sky with white clouds, sunlight casts soft highlights on the wave crests. White dotted lines mark the water depth under different sections.",
+      "features": [
+        {
+          "title": "深海速度",
+          "desc": "海啸在深海里的速度和民航飞机差不多，每小时能跑700-800公里。"
+        },
+        {
+          "title": "浪高秘密",
+          "desc": "深海里海啸浪高只有不到1米，船在上面几乎感觉不到颠簸。"
+        },
+        {
+          "title": "近岸变形",
+          "desc": "靠近岸边时海水变浅，浪的速度变慢但高度会疯狂飙升，最高能到30米。"
+        },
+        {
+          "title": "冲击范围",
+          "desc": "一次强海啸能冲击整段沿海岸线，影响几百公里范围内的所有区域。"
+        }
+      ]
+    },
+    {
+      "key": "safety",
+      "label": "避险小妙招",
+      "emoji": "🛟",
+      "visual_description": "Bright, friendly coastal scene with clear safety tips. On the left, a signpost with 4 cartoon warning icons: rapidly receding sea, roaring wave sound, abnormal sea bubbling, emergency evacuation route. On the right, a group of cartoon kids and adults are running uphill to a high shelter marked with a red cross. Callout lines point to each warning sign and the safe shelter. The overall tone is warm and bright, with light blue sky, golden sand beach, and green trees on the high ground. Soft natural sunlight makes the whole scene warm and reassuring.",
+      "features": [
+        {
+          "title": "退潮预警",
+          "desc": "如果看到海边的海水突然快速退去，露出平时看不到的海底，一定要立刻往高处跑。"
+        },
+        {
+          "title": "声音信号",
+          "desc": "海啸来之前往往会传来像火车轰鸣一样的奇怪巨响，这是海浪冲击的前兆。"
+        },
+        {
+          "title": "避险位置",
+          "desc": "要跑到比海平面高20米以上的地方，或者坚固的高楼顶层才足够安全。"
+        },
+        {
+          "title": "自救要点",
+          "desc": "如果不幸被海浪卷走，要尽量抓住漂浮的东西，不要乱挣扎节省体力等待救援。"
+        }
+      ]
+    }
+  ],
+  "caption": "海啸是大海最具冲击力的力量之一，大多由海底地壳运动触发，从深海狂奔到岸边时会变成数十米高的巨浪。只要记住它的典型征兆，提前撤离到高处，就能躲开它的伤害，现在一起解锁它的秘密吧。"
+}

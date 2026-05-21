@@ -1,0 +1,13 @@
+{
+  "id": "18fc3628cc73e18f",
+  "imageUrl": "/static/generated/18fc3628cc73e18f.png",
+  "caption": "本次全箭扫描聚焦分级火箭的结构完整性检测，可精准排查级间分离机构、燃料储箱焊缝的隐蔽缺陷，能有效降低分级失效风险，大幅提升火箭发射可靠性，为各类航天任务顺利实施筑牢安全基础。",
+  "parentId": "1f78e35abdf330d5",
+  "parentClick": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "initialQuery": "火箭的结构是什么样的",
+  "tab": "full_scan",
+  "lang": "zh"
+}

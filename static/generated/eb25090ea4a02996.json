@@ -1,0 +1,91 @@
+{
+  "id": "eb25090ea4a02996",
+  "imageUrl": "/static/generated/eb25090ea4a02996.png",
+  "caption": "你知道吗？看似一体的火箭其实像叠叠乐一样分好多层哦，每一层都有专属任务，燃料烧完就自动脱落减重，才能带着卫星、探测器冲出地球。下次看火箭发射直播时，你可以试着找一找各个结构的位置呀。",
+  "parentId": null,
+  "parentClick": null,
+  "initialQuery": "火箭的结构是什么样的",
+  "tab": "full_scan",
+  "lang": "zh",
+  "topicInfo": {
+    "title": "火箭结构探秘",
+    "en_title": "Rocket Structure",
+    "subtitle": "藏在箭身里的小秘密",
+    "summary": "火箭分层结构各有专属功能",
+    "tabs": [
+      {
+        "key": "full_scan",
+        "label": "全身大扫描",
+        "emoji": "🔍",
+        "visual_description": "A cross-sectional illustration of a full small launch rocket standing vertically against a soft sky-blue background with fluffy white cloud accents. The main body is metallic silver with red and yellow accent stripes, warm side lighting highlights the smooth aluminum texture. Clear labeled callout lines point to each main section, with two inset magnified bubbles showing tiny rivets on the outer shell and woven texture of the heat-resistant coating.",
+        "features": [
+          {
+            "title": "箭体外壳",
+            "desc": "最外层的坚硬金属壳，能扛住飞行时的空气摩擦和高温，保护内部所有零件。"
+          },
+          {
+            "title": "燃料舱",
+            "desc": "占火箭最大空间的部分，装着液态或固态燃料，是火箭飞上天的核心动力来源。"
+          },
+          {
+            "title": "仪器舱",
+            "desc": "装着导航、通讯仪器，像火箭的智能大脑，精准控制飞行方向和速度。"
+          },
+          {
+            "title": "整流罩",
+            "desc": "火箭最顶端的尖尖部分，飞出大气层后会自动脱落，保护内部搭载的设备。"
+          }
+        ]
+      },
+      {
+        "key": "power_core",
+        "label": "动力超能力",
+        "emoji": "🔥",
+        "visual_description": "A close-up cross-sectional illustration of a rocket engine set against a dark cosmic purple background with tiny glowing star dots. The engine is made of matte dark gray heat-resistant alloy, bright orange and blue flame bursts out from the bottom nozzle, dramatic backlighting makes the flame look translucent and fiery. A cutaway section shows internal fuel injection pipes and combustion chamber, with callout lines marking each core component, small sparkles around the flame showing high energy.",
+        "features": [
+          {
+            "title": "燃烧室",
+            "desc": "燃料和氧化剂在这里混合燃烧，能产生几千摄氏度的高温高压气体。"
+          },
+          {
+            "title": "尾喷管",
+            "desc": "燃烧后的高温气体从这里高速喷出，产生的反作用力推着火箭快速前进。"
+          },
+          {
+            "title": "燃料泵",
+            "desc": "每秒能泵出几十升燃料，保证燃烧室有足够燃料持续稳定燃烧。"
+          },
+          {
+            "title": "隔热层",
+            "desc": "贴在发动机内壁的特殊材料，能扛住超高温度，避免发动机被烧坏。"
+          }
+        ]
+      },
+      {
+        "key": "stage_show",
+        "label": "变身小剧场",
+        "emoji": "🚀",
+        "visual_description": "A dynamic illustration of a 3-stage rocket mid-launch, 100km above Earth with the blue planet curving in the lower background and dark space above. The first stage is falling away with small puffs of separation smoke, the second stage engine is just igniting with bright blue flame, soft rim lighting makes each stage's edge glow. Three small side-by-side inset panels show the full separation sequence step by step, with dotted lines marking separation points.",
+        "features": [
+          {
+            "title": "一级火箭",
+            "desc": "位于火箭最底部，燃料用完最先脱落，为火箭提供初始升空动力。"
+          },
+          {
+            "title": "二级火箭",
+            "desc": "一级脱落后自动点火，带着剩余部分继续往大气层外飞行。"
+          },
+          {
+            "title": "三级火箭",
+            "desc": "二级燃料耗尽后脱落，最后将搭载的设备送到预定轨道。"
+          },
+          {
+            "title": "载荷舱",
+            "desc": "装着要送上天的卫星、探测器等，是火箭专门的“乘客舱”。"
+          }
+        ]
+      }
+    ],
+    "caption": "你知道吗？看似一体的火箭其实像叠叠乐一样分好多层哦，每一层都有专属任务，燃料烧完就自动脱落减重，才能带着卫星、探测器冲出地球。下次看火箭发射直播时，你可以试着找一找各个结构的位置呀。"
+  }
+}

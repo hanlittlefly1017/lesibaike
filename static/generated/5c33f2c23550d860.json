@@ -1,0 +1,91 @@
+{
+  "id": "5c33f2c23550d860",
+  "imageUrl": "/static/generated/5c33f2c23550d860.png",
+  "caption": "火山喷发是地球释放内部压力的特殊方式：地下的高温岩浆混着气体不断攒力气，顶破地壳的束缚冲到地表，就变成了我们看到的喷火奇观。不同火山脾气差超大，有的温和淌岩浆，有的爆发送烟灰，还有的偷偷躲在海里喷发哦。",
+  "parentId": null,
+  "parentClick": null,
+  "initialQuery": "火山是怎么喷发的",
+  "tab": "inner_secret",
+  "lang": "zh",
+  "topicInfo": {
+    "title": "火山是怎么喷发的",
+    "en_title": "How Do Volcanoes Erupt",
+    "subtitle": "地下喷火的奇妙秘密",
+    "summary": "岩浆受压冲出地表形成喷发",
+    "tabs": [
+      {
+        "key": "inner_secret",
+        "label": "肚子里的秘密",
+        "emoji": "🔍",
+        "visual_description": "A cutaway cross-section illustration of a classic stratovolcano, with a vibrant warm color palette dominated by deep crimson, glowing orange, and earthy chestnut brown. Soft golden ambient light filters from the top of the frame, highlighting the semi-transparent luminous magma chamber deep underground, the narrow winding magma conduit leading upward, the solid hard rock cap at the volcano’s mouth, and bubbling high-pressure gas pockets inside the magma. Thin white label lines with cute cartoon markers point to each key component, a small magnified inset shows gas bubbles expanding in thick magma, with matte textured rock surfaces, glossy luminous magma material, and a clean off-white background for clear visibility.",
+        "features": [
+          {
+            "title": "岩浆仓库",
+            "desc": "地下深处的高温岩浆库，是火山喷发的原料储备站。"
+          },
+          {
+            "title": "上升通道",
+            "desc": "岩浆顺着地壳的裂缝往上爬，是通往地面的专属通道。"
+          },
+          {
+            "title": "堵头盖子",
+            "desc": "火山口顶部的坚硬岩石盖，牢牢压住底下的岩浆和气体。"
+          },
+          {
+            "title": "气体推手",
+            "desc": "岩浆里的气泡越胀越大，是把岩浆推出去的核心动力。"
+          }
+        ]
+      },
+      {
+        "key": "erupt_show",
+        "label": "喷发小剧场",
+        "emoji": "🎬",
+        "visual_description": "A step-by-step sequential comic-style illustration of a volcanic eruption, with a bright dynamic color palette featuring fiery tangerine, ash gray, and soft sky blue. Warm backlighting from the glowing eruption core makes every detail pop. Four equal-sized sequential panels show: 1) magma bubbling under the rock crust, 2) high-pressure gas breaking through the rock cap, 3) lava and ash bursting high into the sky, 4) molten lava flowing slowly down the volcano slope. Each panel has tiny cute cartoon kid observers standing at a safe distance, with textured flowing lava, fluffy soft ash clouds, glossy smooth panel borders, and a pale blue sky background.",
+        "features": [
+          {
+            "title": "蓄力阶段",
+            "desc": "岩浆和气体不断积累，把岩石盖顶得越来越鼓。"
+          },
+          {
+            "title": "破盖瞬间",
+            "desc": "气体压力超过盖子承受力，猛地把岩石层冲破。"
+          },
+          {
+            "title": "喷发高峰",
+            "desc": "岩浆、火山灰、碎石跟着气体一起冲上几千米高空。"
+          },
+          {
+            "title": "收尾阶段",
+            "desc": "压力释放完，岩浆顺着山坡慢慢流，喷发结束。"
+          }
+        ]
+      },
+      {
+        "key": "cool_facts",
+        "label": "还有超酷的",
+        "emoji": "✨",
+        "visual_description": "A whimsical side-by-side comparison illustration of 3 totally different volcanic eruption types, with a playful vibrant color scheme. Soft diffused overhead light gives the whole scene a cheerful, friendly tone. Left shows a gentle oozing lava flow from a wide shield volcano, middle shows an explosive ash eruption from a pointy stratovolcano, right shows a tiny underwater volcanic vent bubbling under deep blue seawater. Small cute fact bubbles float next to each eruption type, with textured rocky volcano surfaces, shiny rippling blue water for the underwater section, fluffy white cloud background, and tiny cartoon tropical fish swimming next to the underwater volcano for extra fun.",
+        "features": [
+          {
+            "title": "温柔喷发型",
+            "desc": "有的火山只会慢慢流岩浆，几乎不会爆炸，性格超温和。"
+          },
+          {
+            "title": "爆炸猛冲型",
+            "desc": "脾气爆的火山会把火山灰喷到几万米高空，能遮天蔽日。"
+          },
+          {
+            "title": "海底隐身型",
+            "desc": "大部分火山藏在海里，喷发时只有海水冒泡，很难被发现。"
+          },
+          {
+            "title": "冰下喷火型",
+            "desc": "南极的冰盖下也有火山，喷火时会把厚冰融化成大湖。"
+          }
+        ]
+      }
+    ],
+    "caption": "火山喷发是地球释放内部压力的特殊方式：地下的高温岩浆混着气体不断攒力气，顶破地壳的束缚冲到地表，就变成了我们看到的喷火奇观。不同火山脾气差超大，有的温和淌岩浆，有的爆发送烟灰，还有的偷偷躲在海里喷发哦。"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "cfc1377fcf9cfa0e",
+  "imageUrl": "/static/generated/cfc1377fcf9cfa0e.png",
+  "caption": "我们看到的蓝天其实是阳光玩的小魔术：太阳光由七色光组成，蓝光波长短，碰到大气中的尘埃、水汽微粒时会发生散射，铺满整个天空，所以我们抬头就看到了澄澈的蓝色。傍晚阳光斜穿大气层，蓝光被散射殆尽，就会出现暖融融的橙红色晚霞。",
+  "parentId": null,
+  "parentClick": null,
+  "initialQuery": "为什么天空是蓝色的",
+  "tab": "magnify",
+  "lang": "zh",
+  "topicInfo": {
+    "title": "为什么天空是蓝色的",
+    "en_title": "Why is the Sky Blue",
+    "subtitle": "天空蓝色的小秘密",
+    "summary": "太阳光中的蓝光被大气微粒散射，形成蓝色天空。",
+    "tabs": [
+      {
+        "key": "magnifying",
+        "label": "放大镜看光线",
+        "emoji": "🔍",
+        "layout_prompt": "This is a 16:9 illustrated encyclopedia page for kids aged 8-14. The main visual area takes up 45% of the left side, depicting a cross-section of Earth's atmosphere: warm golden sunlight splits into seven colored rays as it enters the atmosphere, tiny blue light particles bounce around everywhere when meeting tiny dust and water vapor molecules, while longer red, orange, yellow rays travel straight to the ground. Soft light blue background, with thin white label lines pointing to scattering blue particles. The right side is the info module area taking up 55% of the space, with 3 rounded light blue info cards with white borders: 1. First card titled \"基础小档案\" containing: \"• 现象名称：瑞利散射 • 发生位置：地球大气层 • 涉及光线：七色太阳光\"; 2. Second card titled \"超简单原理\" containing: \"• 蓝光波长短，更容易被大气微粒弹开 • 其他颜色光波长长，直接落到地面 • 四散的蓝光进到眼睛里，天空就变蓝啦\"; 3. Third card titled \"你知道吗\" containing: \"• 傍晚天空变红是因为蓝光都被散射光，只剩长波红橙光哦\". The top of the page has a large bold Chinese title \"为什么天空是蓝色的\", below it a small gray subtitle \"阳光的小魔术\", and a tiny English tag \"Why is the Sky Blue\" at the top right corner. The overall style is cute, bright, suitable for children."
+      },
+      {
+        "key": "experiment",
+        "label": "亲手玩一玩",
+        "emoji": "🧪",
+        "layout_prompt": "This is a 16:9 illustrated encyclopedia page for kids aged 8-14. The main visual area takes up 40% of the top half, depicting a lovely cartoon kid holding a transparent glass filled with water and a little milk, shining a flashlight at the glass: the side of the glass shows light blue color, the front shows orange-red color, warm soft lighting, bright and vivid color matching. The bottom half is the info module area taking up 60% of the space, with 3 rounded light yellow info cards with white borders: 1. First card titled \"实验材料清单\" containing: \"• 透明玻璃杯1个 • 清水1杯 • 纯牛奶3滴 • 普通手电筒1支\"; 2. Second card titled \"一步步来做\" containing: \"1. 玻璃杯装满清水，滴入3滴牛奶搅匀 2. 拉上窗帘关好门窗保持房间昏暗 3. 手电筒从杯子侧面照射，观察水的颜色 4. 手电筒从杯子正面照射，再次观察颜色\"; 3. Third card titled \"你会看到\" containing: \"• 侧面看水是淡蓝色，和蓝天原理完全一致 • 正面看是橙红色，和晚霞的原理一模一样\". The top of the page has a large bold Chinese title \"为什么天空是蓝色的\", below it a small gray subtitle \"在家就能玩的小实验\", and a tiny English tag \"Why is the Sky Blue\" at the top right corner. The overall style is playful, child-friendly, easy to follow."
+      },
+      {
+        "key": "funfacts",
+        "label": "冷知识大爆料",
+        "emoji": "🤯",
+        "layout_prompt": "This is a 16:9 illustrated encyclopedia page for kids aged 8-14. The main visual area takes up 50% of the left side, depicting 4 cute cartoon planets in a row, each marked with their sky color: Earth with blue sky, Mars with red sky, Venus with orange sky, Moon with black sky, dark space background with tiny glittering stars, soft neon color matching. The right side is the info module area taking up 50% of the space, with 3 rounded light purple info cards with white borders: 1. First card titled \"外星天空什么样\" containing: \"• 火星：红色，大气满是红色沙尘粒子 • 金星：橙黄色，浓密大气更易散射黄光 • 月球：黑色，没有大气没法散射光线\"; 2. Second card titled \"趣味冷知识\" containing: \"• 阴天天是灰色：云层太厚所有光混合在一起 • 大海是蓝色：也是海水散射蓝光的原理哦\"; 3. Third card titled \"好玩度评分\" containing: \"• 神奇指数：⭐⭐⭐⭐⭐ • 好懂指数：⭐⭐⭐⭐ • 可实验指数：⭐⭐⭐⭐⭐\". The top of the page has a large bold Chinese title \"为什么天空是蓝色的\", below it a small gray subtitle \"你不知道的冷知识\", and a tiny English tag \"Why is the Sky Blue\" at the top right corner. The overall style is cool, full of curiosity, suitable for children."
+      }
+    ],
+    "caption": "我们看到的蓝天其实是阳光玩的小魔术：太阳光由七色光组成，蓝光波长短，碰到大气中的尘埃、水汽微粒时会发生散射，铺满整个天空，所以我们抬头就看到了澄澈的蓝色。傍晚阳光斜穿大气层，蓝光被散射殆尽，就会出现暖融融的橙红色晚霞。"
+  }
+}

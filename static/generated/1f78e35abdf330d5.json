@@ -1,0 +1,13 @@
+{
+  "id": "1f78e35abdf330d5",
+  "imageUrl": "/static/generated/1f78e35abdf330d5.png",
+  "caption": "火箭分级技术是航天运力跃升的核心突破，通过逐级抛除耗尽燃料的冗余舱段削减无效重量，突破了单级火箭难以达到的入轨速度瓶颈，为深空探测、空间站建设、商业航天等各类航天活动筑牢了工程基础。",
+  "parentId": "38a9fa0e5b15d6f7",
+  "parentClick": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "initialQuery": "火箭的结构是什么样的",
+  "tab": "full_scan",
+  "lang": "zh"
+}

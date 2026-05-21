@@ -1,0 +1,37 @@
+{
+  "id": "e461882d56eddc23",
+  "imageUrl": "/static/generated/e461882d56eddc23.png",
+  "caption": "椰子大多生长在炎热多雨的热带海边，为了让种子掉落在缺水的沙滩后能顺利发芽，它会在果实内部提前储存满含电解质、糖分的营养液，就是我们喝到的清甜椰汁。未成熟的椰子椰汁最多最好喝，完全成熟后椰汁会逐渐转化为厚厚的椰肉。",
+  "parentId": null,
+  "parentClick": null,
+  "initialQuery": "椰子里为什么会有这么多水",
+  "tab": "structure",
+  "lang": "zh",
+  "topicInfo": {
+    "title": "椰子里为什么有这么多水",
+    "en_title": "Why Is There So Much Water Inside Coconuts",
+    "subtitle": "椰汁的形成小秘密",
+    "summary": "是椰子为种子储备的营养液，供其发芽使用",
+    "tabs": [
+      {
+        "key": "structure",
+        "label": "放大镜看构造",
+        "emoji": "🔍",
+        "layout_prompt": "This is a 16:9 illustrated encyclopedia page for kids aged 8-14, with soft light beige background dotted with tiny palm leaf patterns. The 45% left area is the main visual zone: a fresh coconut cut in half, clear light blue coconut water swaying inside, annotation lines pointing to 4 parts: outer fibrous husk, hard shell, white coconut meat, hollow cavity with water, bright warm sunlight filtering through palm leaves, vibrant tropical color palette. The 55% right area is info zone with 3 rounded light blue info cards: First card titled \"基础小档案\" with content: \"• 中文名称：椰子 • 所属类别：棕榈科椰属果实 • 成熟周期：12个月左右\"; Second card titled \"椰汁初印象\" with content: \"• 颜色：未成熟时淡青透明，成熟后无色 • 口感：清甜带淡椰香，富含电解质\"; Third card titled \"核心作用\" with content: \"• 为椰子种子发芽提供水分和养分\". The top of the page has large bold Chinese title \"椰子里为什么有这么多水\", small gray subtitle \"椰汁的形成小秘密\", tiny English label \"Why Is There So Much Water Inside Coconuts\" at top right corner."
+      },
+      {
+        "key": "growth",
+        "label": "成长小日记",
+        "emoji": "🌱",
+        "layout_prompt": "This is a 16:9 illustrated encyclopedia page for kids aged 8-14, with soft light beige background dotted with tiny palm leaf patterns. The 40% upper area is the main visual zone: a warm hand-drawn timeline illustration of coconut growth: small green coconut hanging on palm tree → plump green coconut full of water → brown mature coconut sprouting on golden beach, soft warm sunlight, cute cartoon style. The 60% lower area is info zone with 3 rounded light green info cards: First card titled \"生长小日记\" with content: \"• 挂果3个月：开始形成椰汁，量少味酸 • 挂果7个月：椰汁量最大，清甜好喝 • 挂果12个月：椰汁减少，大部分转化为椰肉\"; Second card titled \"你知道吗\" with content: \"• 无菌的新鲜椰汁紧急时可以直接当作输液替代品哦\"; Third card titled \"小评分卡\" with content: \"• 解渴指数：★★★★★ • 营养指数：★★★★ • 便携指数：★★★\". The top of the page has large bold Chinese title \"椰子里为什么有这么多水\", small gray subtitle \"椰汁的形成小秘密\", tiny English label \"Why Is There So Much Water Inside Coconuts\" at top right corner."
+      },
+      {
+        "key": "usage",
+        "label": "超酷小妙用",
+        "emoji": "✨",
+        "layout_prompt": "This is a 16:9 illustrated encyclopedia page for kids aged 8-14, with soft light beige background dotted with tiny palm leaf patterns. The 45% left area is the main visual zone: a cute cartoon illustration of a kid holding a coconut drinking happily, next to it are coconut popsicles, coconut sago dessert and cut coconut meat, bright cheerful color palette, soft light. The 55% right area is info zone with 3 rounded light yellow info cards: First card titled \"花式吃法\" with content: \"• 直接喝：解暑补水分 • 做甜品：加西米、水果做椰汁西米露 • 冻冰棒：清甜无添加超好吃\"; Second card titled \"注意小提示\" with content: \"• 开壳后的椰汁要尽快喝完，很容易变质哦 • 青椰汁更清爽，老椰汁味道更香浓\"; Third card titled \"冷知识播报\" with content: \"• 一棵成年椰子树一年可以结70-120个椰子哦\". The top of the page has large bold Chinese title \"椰子里为什么有这么多水\", small gray subtitle \"椰汁的形成小秘密\", tiny English label \"Why Is There So Much Water Inside Coconuts\" at top right corner."
+      }
+    ],
+    "caption": "椰子大多生长在炎热多雨的热带海边，为了让种子掉落在缺水的沙滩后能顺利发芽，它会在果实内部提前储存满含电解质、糖分的营养液，就是我们喝到的清甜椰汁。未成熟的椰子椰汁最多最好喝，完全成熟后椰汁会逐渐转化为厚厚的椰肉。"
+  }
+}

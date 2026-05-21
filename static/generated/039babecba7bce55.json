@@ -1,0 +1,13 @@
+{
+  "id": "039babecba7bce55",
+  "imageUrl": "/static/generated/039babecba7bce55.png",
+  "caption": "你点击的是火箭分级结构区域，这种分级设计通过抛离燃料耗尽的闲置箭体，大幅削减飞行过程中的无效重量，能显著提升火箭运载上限，是当前人类开展高轨发射、深空探测任务的核心技术支撑。",
+  "parentId": "eb25090ea4a02996",
+  "parentClick": {
+    "x": 0.5102,
+    "y": 0.7374
+  },
+  "initialQuery": "火箭的结构是什么样的",
+  "tab": "full_scan",
+  "lang": "zh"
+}

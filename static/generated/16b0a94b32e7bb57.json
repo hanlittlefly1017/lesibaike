@@ -1,0 +1,91 @@
+{
+  "id": "16b0a94b32e7bb57",
+  "imageUrl": "/static/generated/16b0a94b32e7bb57.png",
+  "caption": "火山喷发是地球内部能量释放的神奇自然现象，滚烫的岩浆从地底冲破地壳涌出，既会带来遮天蔽日的火山灰、灼热的熔岩流，也能孕育出肥沃的土壤和独特的地质景观，是大地藏了千万年的奇妙秘密。",
+  "parentId": null,
+  "parentClick": null,
+  "initialQuery": "火山是怎么喷发的",
+  "tab": "secret",
+  "lang": "zh",
+  "topicInfo": {
+    "title": "火山喷发",
+    "en_title": "Volcanic Eruption",
+    "subtitle": "大地的喷火魔法秀",
+    "summary": "地下岩浆冲出地表的自然现象",
+    "tabs": [
+      {
+        "key": "secret",
+        "label": "地底小秘密",
+        "emoji": "🔍",
+        "visual_description": "Cross-section illustration of the Earth's crust under a volcano, with warm orange and deep brown main tones. The main body shows a conical volcano above ground, a glowing bright red magma chamber 10-30km underground connected to the crater by a narrow magma conduit. Soft side lighting highlights the viscous bubbly texture of magma, callout lines point to the magma chamber, conduit, crater and tectonic gaps, with a small magnified inset showing bubbling magma in detail.",
+        "features": [
+          {
+            "title": "岩浆仓库",
+            "desc": "地下深处的高温岩石熔成岩浆，攒在叫做岩浆房的地下空间里。"
+          },
+          {
+            "title": "上升通道",
+            "desc": "岩浆比周围岩石轻，会顺着岩层的缝隙慢慢往地表的方向爬。"
+          },
+          {
+            "title": "压力爆发",
+            "desc": "岩浆里的气体越攒越多，压力足够大时就会冲破地壳喷出来。"
+          },
+          {
+            "title": "喷发产物",
+            "desc": "喷出来的除了岩浆，还有高温火山灰、有毒气体和碎岩石块。"
+          }
+        ]
+      },
+      {
+        "key": "process",
+        "label": "喷火全过程",
+        "emoji": "🔥",
+        "visual_description": "Step-by-step sequential illustration on a light blue sky background, with bright warm color palette. Four side-by-side panels show different eruption stages: first quiet volcano with faint smoke, second swelling crater with bubbling lava, third explosive burst of dark ash cloud shooting 2km high, fourth slow lava flow down the slopes. Soft top sunlight highlights fluffy ash and glossy lava texture, semi-transparent callouts mark each stage's time scale.",
+        "features": [
+          {
+            "title": "冒烟预警",
+            "desc": "喷发前几周到几个月，火山口会先冒出热气，还会有频繁小地震。"
+          },
+          {
+            "title": "猛烈爆发",
+            "desc": "最先冲出来的是高压气体和火山灰，最高能喷到几万米高空。"
+          },
+          {
+            "title": "熔岩流淌",
+            "desc": "爆发过后，黏稠的岩浆会从火山口慢慢往山坡下方流动。"
+          },
+          {
+            "title": "渐渐平息",
+            "desc": "喷发结束后，火山会进入几年到几百年不等的休眠期。"
+          }
+        ]
+      },
+      {
+        "key": "funfact",
+        "label": "超冷小知识",
+        "emoji": "✨",
+        "visual_description": "Collection of 4 cute stylized volcanoes on a pale green background, with vibrant playful color tone. Each has distinct features: a blue lava volcano from Indonesia, an underwater volcano bubbling under the sea, an ice-covered volcano in Antarctica, a mud volcano spouting thick gray mud. Soft round shadows under each volcano, dotted callout lines point to their unique features, with smooth cartoonish edges overall.",
+        "features": [
+          {
+            "title": "蓝色熔岩",
+            "desc": "印尼卡瓦伊真火山会喷蓝色火焰，是硫磺气体燃烧产生的特殊效果。"
+          },
+          {
+            "title": "海底火山",
+            "desc": "海里的火山喷发会形成新的小岛，夏威夷群岛就是这么慢慢形成的。"
+          },
+          {
+            "title": "冰下火山",
+            "desc": "南极冰盖下藏着很多火山，喷发会把厚厚的冰融化成地下湖泊。"
+          },
+          {
+            "title": "泥火山",
+            "desc": "还有的火山不喷岩浆，只会喷出凉凉的泥浆和少量天然气哦。"
+          }
+        ]
+      }
+    ],
+    "caption": "火山喷发是地球内部能量释放的神奇自然现象，滚烫的岩浆从地底冲破地壳涌出，既会带来遮天蔽日的火山灰、灼热的熔岩流，也能孕育出肥沃的土壤和独特的地质景观，是大地藏了千万年的奇妙秘密。"
+  }
+}

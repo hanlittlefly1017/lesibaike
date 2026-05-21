@@ -1,0 +1,13 @@
+{
+  "id": "38a9fa0e5b15d6f7",
+  "imageUrl": "/static/generated/38a9fa0e5b15d6f7.png",
+  "caption": "你点击的是火箭分级结构相关区域，这种分级设计破解了单级火箭难以突破地球引力的运力瓶颈，通过抛去耗尽燃料的冗余舱段减重，可大幅提升载荷投送能力，是人类开展航天活动、探索深空的核心工程基础。",
+  "parentId": "eb25090ea4a02996",
+  "parentClick": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "initialQuery": "火箭的结构是什么样的",
+  "tab": "full_scan",
+  "lang": "zh"
+}

@@ -1,0 +1,91 @@
+{
+  "id": "d44fba09fc12bc87",
+  "imageUrl": "/static/generated/d44fba09fc12bc87.png",
+  "caption": "138亿年前的一场大爆炸，催生了我们熟悉的时间、空间与所有物质。从比尘埃还小的奇点，到如今无边无际的星辰大海，宇宙的诞生藏着无数未解谜题，正等着爱探索的你未来逐一解锁。",
+  "parentId": null,
+  "parentClick": null,
+  "initialQuery": "宇宙是怎么诞生的",
+  "tab": "bigbang",
+  "lang": "zh",
+  "topicInfo": {
+    "title": "宇宙的诞生",
+    "en_title": "The Birth of the Universe",
+    "subtitle": "探秘万物起源的秘密",
+    "summary": "主流假说为138亿年前宇宙大爆炸",
+    "tabs": [
+      {
+        "key": "bigbang",
+        "label": "爆炸小剧场",
+        "emoji": "💥",
+        "visual_description": "A vibrant, whimsical illustration of the Big Bang set against a deep indigo background. At the center, a tiny glowing singularity of pearlescent white and hot pink bursts outward, with wavy streams of neon orange, electric blue, and soft yellow energy unfurling like flower petals. Thin white labeled lines point to key parts: the 1-second-old universe, first forming quarks, cooling hydrogen clouds, and a small inset bubble showing the size of the universe at 3 minutes. Soft, diffused warm light radiates from the center, with tiny sparkling star dots scattered around the outer edges.",
+        "features": [
+          {
+            "title": "起点超小",
+            "desc": "最初的宇宙比一粒灰尘还小，温度高到难以想象。"
+          },
+          {
+            "title": "膨胀超快",
+            "desc": "爆炸后不到1秒，宇宙就膨胀到了银河系那么大的规模。"
+          },
+          {
+            "title": "逐渐降温",
+            "desc": "温度持续下降后，才慢慢形成了质子、中子这类基础小粒子。"
+          },
+          {
+            "title": "原子诞生",
+            "desc": "大爆炸38万年后，第一批氢原子、氦原子才正式出现。"
+          }
+        ]
+      },
+      {
+        "key": "evidence",
+        "label": "找证据小侦探",
+        "emoji": "🔍",
+        "visual_description": "A cheerful detective-themed illustration for kids, set on a light periwinkle background. A cartoon magnifying glass with googly eyes hovers over a wavy strip of cosmic microwave background radiation, rendered as soft mottled orange and blue waves. Labeled callouts point to four elements: a blip of radio static on a tiny old TV screen, a stretched galaxy light spectrum, ancient light temperature readings, and a small jar icon representing leftover helium from the Big Bang. Soft cool-toned shadowing under each element gives a playful 3D pop effect, with tiny confetti star accents scattered around.",
+        "features": [
+          {
+            "title": "电视雪花",
+            "desc": "老式电视没信号时的雪花，有1%就是大爆炸留下的余温哦。"
+          },
+          {
+            "title": "红移现象",
+            "desc": "远处星系的光都偏红色，说明宇宙直到现在还在不停膨胀。"
+          },
+          {
+            "title": "元素匹配",
+            "desc": "现在宇宙里氢和氦的比例，刚好和大爆炸的计算结果吻合。"
+          },
+          {
+            "title": "远古余光",
+            "desc": "科学家还能捕捉到138亿年前大爆炸留下的宇宙背景光。"
+          }
+        ]
+      },
+      {
+        "key": "hypothesis",
+        "label": "奇思妙想库",
+        "emoji": "✨",
+        "visual_description": "A whimsical, colorful illustration of alternate universe birth theories on a soft lavender background. Three playful, cartoonish vignettes are arranged in a semicircle: a bouncing multiverse bubble bumping into another to make a new universe, a giant cosmic egg hatching into twinkling stars, and a cyclic universe shrinking and bouncing back like a yoyo. Thin dotted lines connect each vignette to small, friendly text labels, with soft glowing pastel light surrounding each scene, and tiny rainbow sparkles scattered between each idea.",
+        "features": [
+          {
+            "title": "宇宙蛋假说",
+            "desc": "有人认为宇宙原来是一颗巨型神蛋，破壳后才慢慢变大形成万物。"
+          },
+          {
+            "title": "泡泡宇宙说",
+            "desc": "我们的宇宙可能是更大的多元宇宙里，一个飘着的独立小泡泡。"
+          },
+          {
+            "title": "反弹宇宙说",
+            "desc": "宇宙会反复膨胀收缩，大爆炸是上一代宇宙收缩后的反弹。"
+          },
+          {
+            "title": "等你解谜",
+            "desc": "这些都只是趣味猜想，说不定你长大能找到宇宙诞生的真相哦。"
+          }
+        ]
+      }
+    ],
+    "caption": "138亿年前的一场大爆炸，催生了我们熟悉的时间、空间与所有物质。从比尘埃还小的奇点，到如今无边无际的星辰大海，宇宙的诞生藏着无数未解谜题，正等着爱探索的你未来逐一解锁。"
+  }
+}

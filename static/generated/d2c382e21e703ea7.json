@@ -1,0 +1,13 @@
+{
+  "id": "d2c382e21e703ea7",
+  "imageUrl": "/static/generated/d2c382e21e703ea7.png",
+  "caption": "你点击的是火箭的分级结构区域。分级设计通过抛弃燃尽燃料的废弃箭体削减无效重量，可大幅提升火箭运力上限，是人类突破地球引力束缚、将各类航天器送入预定轨道的核心基础技术。",
+  "parentId": "eb25090ea4a02996",
+  "parentClick": {
+    "x": 0.4955,
+    "y": 0.0428
+  },
+  "initialQuery": "火箭的结构是什么样的",
+  "tab": "full_scan",
+  "lang": "zh"
+}

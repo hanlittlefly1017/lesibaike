@@ -1,0 +1,81 @@
+{
+  "title": "旗鱼",
+  "en_title": "Sailfish",
+  "subtitle": "海洋速度冠军",
+  "summary": "吻尖似枪背鳍如帆，海洋游速冠军",
+  "tabs": [
+    {
+      "key": "appearance",
+      "label": "放大瞅模样",
+      "emoji": "🔍",
+      "visual_description": "A side view of an adult sailfish swimming in clear light blue seawater, with warm golden sunlight filtering through the water surface to cast dappled light on its body. Its sharp bony snout is silvery gray, the fully unfolded dorsal fin is blue-purple with white spots like a sailing canvas, and the streamlined body has a smooth metallic scale texture. There are annotation lines pointing to the snout, dorsal fin, caudal fin and lateral line respectively, plus a small magnified frame showing the fine texture of the dorsal fin scales, with tiny silver bubbles floating around, the overall tone is fresh blue and gold.",
+      "features": [
+        {
+          "title": "尖枪长吻",
+          "desc": "旗鱼的吻部像锋利的长枪，既可以戳伤猎物，还能有效减少水流阻力。"
+        },
+        {
+          "title": "帆状背鳍",
+          "desc": "它的背鳍展开比身体还高，像扬起的船帆，高速游动时会收起来降低阻力。"
+        },
+        {
+          "title": "月牙尾鳍",
+          "desc": "尾鳍是锋利的月牙形状，快速摆动时能爆发出超强的推力，带动身体冲刺。"
+        },
+        {
+          "title": "流线身材",
+          "desc": "身体是完美的流线型，表面覆盖的光滑黏液还能进一步减少和水的摩擦。"
+        }
+      ]
+    },
+    {
+      "key": "ability",
+      "label": "超能力揭秘",
+      "emoji": "⚡",
+      "visual_description": "A dynamic hunting scene of a sailfish chasing a school of sardines in bright turquoise ocean. The sailfish leans slightly, dorsal fin half retracted, leaving a silver-white water trail behind its crescent-shaped caudal fin. There are annotations around it marking its maximum swimming speed of 110 km/h, a partial cross-section showing its strong red muscle fibers, and a small comparison box comparing its speed with a human swimmer and a civilian speedboat. Bright natural light, dynamic splash effects, the overall tone is vibrant blue and silver.",
+      "features": [
+        {
+          "title": "闪电速度",
+          "desc": "旗鱼最快游速能达到每小时110公里，比普通民用轮船快3倍还多。"
+        },
+        {
+          "title": "围猎高手",
+          "desc": "它们会组队把小鱼群赶到海面，再用长吻击打晕猎物后再进食，捕猎效率极高。"
+        },
+        {
+          "title": "潜水能手",
+          "desc": "旗鱼能潜到水下800米的深处，轻松适应不同水层的温度和压力变化。"
+        },
+        {
+          "title": "敏锐感知",
+          "desc": "它的侧线能感知水流的微小震动，哪怕距离很远也能发现猎物的位置。"
+        }
+      ]
+    },
+    {
+      "key": "funfacts",
+      "label": "冷知识大爆料",
+      "emoji": "✨",
+      "visual_description": "A life cycle comparison illustration of sailfish against a soft gradient blue ocean background. On the far left is a 1cm newly hatched larva with a magnified box showing its transparent tiny body, next is a 1-year-old juvenile half the height of a 10-year-old child, then an adult sailfish longer than a small fishing boat. Age markers are placed under each individual, with cute small seaweed and shell decorations on the edges, warm soft ambient light, the overall tone is soft blue and warm yellow.",
+      "features": [
+        {
+          "title": "幼崽迷你",
+          "desc": "刚孵化的旗鱼只有1厘米长，还没有小朋友的小拇指指甲盖大呢。"
+        },
+        {
+          "title": "生长超快",
+          "desc": "只要一年时间，小旗鱼就能长到1.5米长，比小学高年级的同学还高。"
+        },
+        {
+          "title": "寿命不短",
+          "desc": "野生旗鱼的寿命最长能达到15年，一生可以游过几十万海里的遥远距离。"
+        },
+        {
+          "title": "温顺怕人",
+          "desc": "旗鱼虽然捕猎时很凶猛，但不会主动攻击人类，遇到潜水员还会主动躲开。"
+        }
+      ]
+    }
+  ],
+  "caption": "作为公认的海洋速度冠军，旗鱼广泛分布在全球热带、亚热带海域。它们标志性的尖长吻部和帆状背鳍辨识度极高，是海洋里的顶级捕猎者，也是海洋纪录片的人气明星，目前已被列入世界保护动物名录。"
+}

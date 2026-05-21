@@ -1,0 +1,37 @@
+{
+  "id": "ad0c947310ad6a72",
+  "imageUrl": "/static/generated/ad0c947310ad6a72.png",
+  "caption": "CPU是电子设备的核心运算大脑，每秒可完成数十亿次计算。它通过取指令、解码含义、执行操作三步循环运行，大到玩3D游戏、小到打字输入，所有设备指令都要经过它的处理才能生效。",
+  "parentId": null,
+  "parentClick": null,
+  "initialQuery": "CPU 是如何工作的",
+  "tab": "magnify",
+  "lang": "zh",
+  "topicInfo": {
+    "title": "CPU是如何工作的",
+    "en_title": "How Does a CPU Work",
+    "subtitle": "电脑的核心运算大脑",
+    "summary": "CPU通过取指、解码、执行三步完成各类计算任务",
+    "tabs": [
+      {
+        "key": "structure",
+        "label": "放大镜",
+        "emoji": "🔍",
+        "layout_prompt": "This is a 16:9 children's encyclopedia illustration page. The main visual area takes up 45% of the left side: a vivid cross-section illustration of a desktop CPU, with matte silver heat spreader shell, glowing golden circuit paths inside the transparent silicon die, soft blue backlight, 3 labeled lines pointing to core components respectively. The right 55% is the info module area with 3 rounded white info cards with light blue shadow: 1. Card titled \"基础小档案\" with content: \"• 全称：中央处理器 • 别名：电脑大脑 • 单核心大小：指甲盖1/10\"; 2. Card titled \"核心组成\" with content: \"• 控制单元：发号施令的指挥官 • 运算单元：做计算的小工人 • 缓存：临时存资料的小书架\"; 3. Card titled \"速度小科普\" with content: \"• 普通家用CPU每秒可运算100亿次\". The top of the page has large bold Chinese title \"CPU的内部构造\", gray subtitle \"看看它的身体里有什么\", small English label \"Internal Structure\" at the top right corner. The overall tone is bright and techy, suitable for kids aged 8-14."
+      },
+      {
+        "key": "workflow",
+        "label": "时光机",
+        "emoji": "⏳",
+        "layout_prompt": "This is a 16:9 children's encyclopedia illustration page. The main visual area takes up 45% of the left side: a cute anthropomorphic illustration of CPU working process, cartoon little courier taking envelopes from the storage shelf, cartoon translator decoding the text on the envelope, cartoon worker doing math on a blackboard, connected by orange glowing arrows, warm and lively color tone. The right 55% is the info module area with 3 rounded white info cards with orange shadow: 1. Timeline style card titled \"工作三步曲\" with content: \"1. 取指：从内存拿要执行的任务 2. 解码：翻译任务的具体要求 3. 执行：完成计算并输出结果\"; 2. Contrast card titled \"和你写作业对比\" with content: \"• 取指=拿作业本看题目 • 解码=读明白题目要求 • 执行=动笔写答案\"; 3. Card titled \"趣味小知识\" with content: \"• CPU每步操作耗时不到十亿分之一秒\". The top of the page has large bold Chinese title \"CPU的工作流程\", gray subtitle \"它干活只需要三步\", small English label \"Working Process\" at the top right corner."
+      },
+      {
+        "key": "funfacts",
+        "label": "还有更酷的",
+        "emoji": "✨",
+        "layout_prompt": "This is a 16:9 children's encyclopedia illustration page. The main visual area takes up 45% of the left side: a collection of different CPU illustrations, including tiny smart watch CPU, mobile phone CPU, desktop CPU, and huge old CPU the size of a room, placed on rainbow gradient tech background with sparkling star effects. The right 55% is the info module area with 3 rounded white info cards with purple shadow: 1. Card titled \"都用在哪\" with content: \"• 手机、电脑、游戏机 • 智能手表、扫地机器人 • 航天飞机、高铁自动驾驶系统\"; 2. Star rating card titled \"能力评分卡\" with content: \"• 运算速度：★★★★★ • 耗能控制：★★★☆☆ • 造价成本：★★★★☆\"; 3. Card titled \"维护小提示\" with content: \"• 要定期清灰避免过热卡顿 • 不要随便拆卸，针脚很容易断\". The top of the page has large bold Chinese title \"CPU的趣味冷知识\", gray subtitle \"你不知道的小秘密\", small English label \"Fun Facts\" at the top right corner."
+      }
+    ],
+    "caption": "CPU是电子设备的核心运算大脑，每秒可完成数十亿次计算。它通过取指令、解码含义、执行操作三步循环运行，大到玩3D游戏、小到打字输入，所有设备指令都要经过它的处理才能生效。"
+  }
+}

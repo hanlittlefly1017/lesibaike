@@ -1,0 +1,81 @@
+{
+  "title": "猎豹",
+  "en_title": "Cheetah",
+  "subtitle": "陆地上最快的猫科动物",
+  "summary": "最高时速115公里，是陆地奔跑速度冠军",
+  "tabs": [
+    {
+      "key": "body_secret",
+      "label": "身体小秘密",
+      "emoji": "🔍",
+      "visual_description": "A side-view full-body illustration of a cheetah standing on sun-warmed savanna grass, with warm golden and tawny color palette. Cutaway sections highlight its lightweight hollow bone structure, enlarged heart and lung organs, and thin black tear stripes running from eyes to mouth. Callout lines with simple cute icons mark each special feature. Soft golden sunset light casts long shadows on the grass, with matte painting texture and bright kid-friendly colors, no complex hard-to-understand details.",
+      "features": [
+        {
+          "title": "空心骨头",
+          "desc": "猎豹的骨头比同体型其他猫科动物轻，还带中空结构，跑起来更省力。"
+        },
+        {
+          "title": "超大心肺",
+          "desc": "它的心脏和肺比普通豹子大30%，能快速给身体供氧，支撑高速奔跑。"
+        },
+        {
+          "title": "泪痕条纹",
+          "desc": "眼睛下方的黑纹能吸收阳光，避免眩光干扰，捕猎时视线更清晰。"
+        },
+        {
+          "title": "半收爪子",
+          "desc": "爪子不能完全收回肉垫，跑的时候像钉子抓地，既能防滑又能提速。"
+        }
+      ]
+    },
+    {
+      "key": "hunting_adventure",
+      "label": "捕猎大闯关",
+      "emoji": "⚡",
+      "visual_description": "A dynamic action illustration of a cheetah sprinting after a Thomson's gazelle on open savanna, with bright midday high-contrast light. Freeze-frame motion lines show its body stretching to maximum length, dust kicking up under its paws. Three small inset panels mark the 3 hunting stages: stalk, sprint, trip, each with a tiny arrow pointing to corresponding movement. Vibrant orange and yellow tones, smooth cartoon texture, no violent content, focus on cheetah's speed and agility.",
+      "features": [
+        {
+          "title": "悄悄埋伏",
+          "desc": "捕猎前会蹲在矮草里偷偷靠近猎物，等到距离30米内才会发起冲刺。"
+        },
+        {
+          "title": "闪电加速",
+          "desc": "最快每秒能跑30米，三步就能跨出20米，爆发力远超其他陆地动物。"
+        },
+        {
+          "title": "巧绊猎物",
+          "desc": "追上猎物时会用前爪拍打猎物的后腿，把它绊倒后再锁喉制服。"
+        },
+        {
+          "title": "耐力有限",
+          "desc": "高速奔跑最多只能撑3分钟，跑太久会体温过高，甚至会晕倒。"
+        }
+      ]
+    },
+    {
+      "key": "cool_facts",
+      "label": "冷知识大爆料",
+      "emoji": "💡",
+      "visual_description": "A side-by-side comparison illustration of cheetah, leopard and jaguar on a light blue gradient background, with soft cool lighting. Each animal has a callout box pointing to their unique spot patterns, body shape and claw features. A small corner inset shows a cheetah cub family next to a conservation worker in a green vest, with gentle watercolor texture and soft pastel tones, clear visual contrast between different big cats for easy recognition.",
+      "features": [
+        {
+          "title": "不会爬树",
+          "desc": "猎豹的爪子不能完全收回，爬不了树，这点和擅长爬树的花豹完全不同。"
+        },
+        {
+          "title": "叫声软萌",
+          "desc": "它不会像狮子老虎那样低沉吼叫，叫声是类似小猫的叽叽咕咕声，特别软。"
+        },
+        {
+          "title": "兄弟联盟",
+          "desc": "雄性猎豹会结成兄弟联盟一起捕猎，雌性猎豹大多单独生活、抚育幼崽。"
+        },
+        {
+          "title": "生存危机",
+          "desc": "现在野生猎豹只剩7000多只，栖息地减少、偷猎是它们最大的生存威胁。"
+        }
+      ]
+    }
+  ],
+  "caption": "猎豹是陆地上奔跑速度最快的哺乳动物，特殊的身体结构让它能短时间飙到115公里的超高速，堪比高速公路上疾驰的汽车。不过它们的高速耐力极差，捕猎成功率仅50%左右，目前野生种群亟需人类保护。"
+}

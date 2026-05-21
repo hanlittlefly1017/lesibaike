@@ -1,0 +1,13 @@
+{
+  "id": "06f18eac802be511",
+  "imageUrl": "/static/generated/06f18eac802be511.png",
+  "caption": "本次全箭结构扫描可精准还原火箭各级的分离触发逻辑、减重时序与载荷适配参数，为优化运载器入轨效率、降低发射成本，以及下一代可复用火箭的结构设计提供核心实测数据与技术支撑。",
+  "parentId": "eb25090ea4a02996",
+  "parentClick": {
+    "x": 0.2256,
+    "y": 0.0832
+  },
+  "initialQuery": "火箭的结构是什么样的",
+  "tab": "full_scan",
+  "lang": "zh"
+}

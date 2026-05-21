@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>乐思百科</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <button class="brand" id="brandButton" type="button">乐思百科</button>
+        <div class="top-actions">
+          <button class="nav-button hidden" id="backButton" type="button">← 返回</button>
+          <button class="nav-button hidden" id="forwardButton" type="button">→</button>
+          <button class="nav-button hidden" id="resetButton" type="button">重置</button>
+          <select id="imageModelSelect" aria-label="图片模型">
+            <option value="gpt-image-2">GPT-image-2</option>
+            <option value="doubao-seedream-5-0-260128">Seedream 5.0</option>
+            <option value="doubao-seedream-4-5-251128">Seedream 4.5</option>
+          </select>
+          <select id="languageSelect" aria-label="语言">
+            <option value="zh">中文</option>
+            <option value="en">English</option>
+          </select>
+          <button class="icon-button" id="settingsButton" type="button" aria-label="设置">⚙</button>
+        </div>
+      </header>
+
+      <main>
+        <section class="home-view" id="homeView">
+          <h1 class="home-title">What do you want to learn today?</h1>
+          <form class="search-pill" id="searchForm">
+            <span class="search-icon">🔍</span>
+            <input id="queryInput" maxlength="100" placeholder="输入一个问题，开始探索..." autocomplete="off" />
+            <button type="submit">Ask</button>
+          </form>
+          <p class="error-line" id="homeError"></p>
+
+          <div class="topic-section">
+            <h2 class="section-heading"><span class="section-icon">🏠</span>Explore Topics</h2>
+            <div class="topic-grid" id="examples">
+              <button type="button" class="topic-card topic-card--blue" data-query="宇宙是怎么诞生的">
+                <span class="topic-emoji">🌍</span>
+                <span class="topic-label">Universe</span>
+              </button>
+              <button type="button" class="topic-card topic-card--green" data-query="蓝鲸">
+                <span class="topic-emoji">🐾</span>
+                <span class="topic-label">Animals</span>
+              </button>
+              <button type="button" class="topic-card topic-card--beige" data-query="火山是怎么喷发的">
+                <span class="topic-emoji">🧪</span>
+                <span class="topic-label">Science</span>
+              </button>
+              <button type="button" class="topic-card topic-card--orange" data-query="金字塔是怎么建造的">
+                <span class="topic-emoji">📖</span>
+                <span class="topic-label">History</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="history-section hidden" id="historySection">
+            <div class="section-header">
+              <h2 class="section-heading"><span class="section-icon">🕘</span>Conversation History</h2>
+              <button type="button" class="view-all-btn" id="viewAllBtn">View All →</button>
+            </div>
+            <div class="history-grid" id="historyGrid"></div>
+          </div>
+        </section>
+
+        <section class="answer-view hidden" id="answerView">
+          <div class="chat-msg chat-msg--user">
+            <span class="chat-avatar chat-avatar--user">👤</span>
+            <div class="chat-bubble chat-bubble--user">
+              <span id="answerQuery"></span>
+            </div>
+          </div>
+          <div class="chat-msg chat-msg--ai">
+            <span class="chat-avatar chat-avatar--ai">✦</span>
+            <div class="chat-bubble chat-bubble--ai">
+              <div class="chat-text" id="answerText">正在思考...</div>
+              <div class="answer-videos hidden" id="answerVideos">
+                <div class="answer-videos-header">
+                  <h4 class="answer-videos-title">▶ 相关视频</h4>
+                  <div class="guide-callout guide-callout--inline" id="videosCallout">
+                    <span class="guide-hand">👆</span>
+                    <span class="guide-label">所有的相关视频都给你准备好啦！</span>
+                  </div>
+                </div>
+                <div class="answer-videos-list" id="answerVideoList"></div>
+              </div>
+            </div>
+          </div>
+          <div class="deep-explore-wrap" id="deepExploreWrap">
+            <div class="guide-btn-anchor">
+              <div class="guide-spot">
+                <span class="guide-ring"></span>
+                <span class="guide-ring guide-ring--delay"></span>
+              </div>
+              <button type="button" class="deep-explore-btn" id="deepExploreBtn">
+                <span class="deep-explore-icon">🔭</span>
+                深度探索
+              </button>
+              <div class="guide-callout">
+                <span class="guide-hand">👆</span>
+                <span class="guide-label">给你看看细节</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="explore-overlay hidden" id="exploreOverlay">
+          <div class="explore-backdrop" id="exploreBackdrop"></div>
+          <div class="explore-panel">
+            <h2 class="explore-panel-title" id="explorePanelTitle"></h2>
+            <nav class="tabs" id="tabs"></nav>
+
+            <div class="explore-body">
+              <div class="explore-main">
+                <div class="poster-stage">
+                  <div class="poster-frame" id="posterFrame">
+                    <img id="posterImage" alt="当前科普海报" />
+                    <div class="empty-poster" id="emptyPoster">好问题呀，让我想想怎么讲给你…</div>
+                    <div class="magic-transition hidden" id="magicTransition">
+                      <div class="magic-portal"></div>
+                      <div class="magic-text" id="magicText">好问题呀，让我想想怎么讲给你…</div>
+                    </div>
+                    <span class="ripple hidden" id="ripple"></span>
+                    <div class="drill-hint hidden" id="drillHint">🔍 给你看看细节</div>
+                  </div>
+                </div>
+
+                <div class="info-row" id="infoRow">
+                  <p class="caption" id="caption"></p>
+                  <p class="warning-line" id="factualWarning"></p>
+                  <p class="error-line" id="exploreError"></p>
+                </div>
+              </div>
+
+              <aside class="explore-sidebar" id="exploreSidebar">
+                <div class="thumbnail-list" id="thumbnailStrip"></div>
+              </aside>
+            </div>
+
+            <div class="explore-panel-footer">
+              <button type="button" class="explore-back-btn" id="exploreBackBtn">返回</button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <div class="modal hidden" id="settingsModal" role="dialog" aria-modal="true" aria-label="设置">
+      <div class="modal-panel">
+        <div class="modal-head">
+          <strong>设置</strong>
+          <button class="icon-button" id="closeSettingsButton" type="button" aria-label="关闭">×</button>
+        </div>
+        <div class="settings-tabs">
+          <button type="button" data-settings-tab="api" class="active">API 配置</button>
+          <button type="button" data-settings-tab="prompts">提示词编辑</button>
+        </div>
+
+        <form class="settings-section" id="apiSettings">
+          <label>
+            <span>LLM 提供商</span>
+            <select id="llmProvider">
+              <option value="deepseek">DeepSeek</option>
+              <option value="openai">OpenAI</option>
+              <option value="claude">Claude</option>
+              <option value="doubao">豆包（火山引擎）</option>
+              <option value="qwen">通义千问（阿里云）</option>
+            </select>
+          </label>
+          <label>
+            <span>LLM API Key</span>
+            <input id="llmApiKey" type="password" autocomplete="off" />
+          </label>
+          <label>
+            <span>Base URL</span>
+            <input id="llmBaseUrl" autocomplete="off" />
+          </label>
+          <label>
+            <span>LLM 模型</span>
+            <input id="llmModel" autocomplete="off" />
+          </label>
+          <label>
+            <span>OpenAI API Key（生图）</span>
+            <input id="openaiApiKey" type="password" autocomplete="off" />
+          </label>
+          <label>
+            <span>生图 Base URL</span>
+            <input id="imageBaseUrl" autocomplete="off" placeholder="留空使用官方 OpenAI API，可填写兼容接口 Base URL" />
+          </label>
+          <label>
+            <span>生图模型</span>
+            <input id="imageModel" autocomplete="off" placeholder="gpt-image-1" />
+          </label>
+          <label>
+            <span>分辨率</span>
+            <select id="imageResolution">
+              <option value="1k">1k</option>
+              <option value="2k">2k</option>
+              <option value="4k">4k</option>
+            </select>
+          </label>
+          <label>
+            <span>生图质量</span>
+            <select id="imageQuality">
+              <option value="medium">medium</option>
+              <option value="high">high</option>
+              <option value="low">low</option>
+              <option value="auto">auto</option>
+            </select>
+          </label>
+          <div class="form-actions">
+            <button type="submit">保存配置</button>
+            <span id="configStatus"></span>
+          </div>
+        </form>
+
+        <section class="settings-section hidden" id="promptSettings">
+          <div class="prompt-editor">
+            <div class="prompt-list" id="promptList"></div>
+            <textarea id="promptText" spellcheck="false"></textarea>
+          </div>
+          <div class="form-actions">
+            <button id="restorePromptButton" type="button">恢复默认</button>
+            <button id="savePromptButton" type="button">保存提示词</button>
+            <span id="promptStatus"></span>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <script src="/static/app.js?v=20260521-v5"></script>
+  </body>
+</html>

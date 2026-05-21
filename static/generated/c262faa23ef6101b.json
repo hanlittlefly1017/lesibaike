@@ -1,0 +1,91 @@
+{
+  "id": "c262faa23ef6101b",
+  "imageUrl": "/static/generated/c262faa23ef6101b.png",
+  "caption": "椰子是热带海边最神奇的果实，穿着三层防水铠甲，能漂洋过海跨越大洋寻找新家。它不仅清甜好喝，还能做成零食、餐具、护肤品，是海边居民人人喜爱的全能小宝藏，藏着超多你想不到的趣味小秘密。",
+  "parentId": null,
+  "parentClick": null,
+  "initialQuery": "椰子",
+  "tab": "peek-inside",
+  "lang": "zh",
+  "topicInfo": {
+    "title": "椰子魔法图鉴",
+    "en_title": "Magic Coconut Illustrated Guide",
+    "subtitle": "海边来的魔法小硬球",
+    "summary": "会旅行的热带全能果实",
+    "tabs": [
+      {
+        "key": "peek-inside",
+        "label": "剥开瞧瞧",
+        "emoji": "🔍",
+        "visual_description": "A half-cut fresh coconut is placed on a light beige sandy beach background, with warm golden afternoon sunlight casting soft dappled shadows. The outer brown fibrous shell has clear rough textures, the middle hard shell section is off-white, the inner coconut meat is creamy white, and the coconut water is translucent with light blue tint. Callout lines point to the outer skin, fiber layer, hard shell, coconut meat and coconut water respectively, with a magnified view of the fine pores on the coconut meat. The overall color palette is warm brown, milky white and light blue, with soft ambient light.",
+        "features": [
+          {
+            "title": "三层铠甲",
+            "desc": "椰子外皮有纤维、硬壳两层保护，最内层是可以吃的椰肉。"
+          },
+          {
+            "title": "天然水仓",
+            "desc": "椰子内部的天然椰汁清甜解渴，刚摘的新鲜椰子里椰汁最多。"
+          },
+          {
+            "title": "越老越香",
+            "desc": "嫩椰子的椰汁更好喝，老椰子的椰肉更厚更香浓，可以榨椰油。"
+          },
+          {
+            "title": "防水外壳",
+            "desc": "椰子的外壳完全防水，能让它长时间浮在海面上不会进水。"
+          }
+        ]
+      },
+      {
+        "key": "cool-uses",
+        "label": "妙用法宝",
+        "emoji": "✨",
+        "visual_description": "A warm yellow wooden table displays various coconut products: fresh coconut, coconut jelly, coconut candy, coconut shell bowl, small basket woven from coconut fiber, and a small jar of coconut oil, under soft warm top light. Cute small icons mark the use of each item, with a magnified view of the transparent coconut oil droplets. The overall tone is warm orange and milky white, with light shadows of tropical palm leaves on the edge of the frame.",
+        "features": [
+          {
+            "title": "超棒食材",
+            "desc": "椰肉可以做成椰子糖、椰子片，加进奶茶、甜品里超好吃。"
+          },
+          {
+            "title": "天然餐具",
+            "desc": "吃完的椰子壳打磨光滑，可以做成小碗、小勺子，好看又环保。"
+          },
+          {
+            "title": "护发神器",
+            "desc": "冷榨的椰子油抹在头发上，能让头发变得顺滑有光泽。"
+          },
+          {
+            "title": "编织材料",
+            "desc": "椰子外层的纤维很结实，可以编成小篮子、地毯、小装饰哦。"
+          }
+        ]
+      },
+      {
+        "key": "fun-facts",
+        "label": "你不知道哦",
+        "emoji": "🤯",
+        "visual_description": "Tropical coast scene at sunset, a coconut floating on the blue sea with small arrows marking its drifting route, a tropical island in the distance, orange-red sunset glow covering the whole scene. Callout line next to the coconut notes \"can drift up to 5000km\", with a small inset illustration of a sprouting coconut, the section shows the sprout growing out of the top germination hole. The overall color palette is orange-red, sea blue and brown, with delicate sea foam details around the coconut.",
+        "features": [
+          {
+            "title": "三个小气孔",
+            "desc": "椰子顶部有三个软的小孔，发芽的小苗会从这里钻出来哦。"
+          },
+          {
+            "title": "漂洋过海",
+            "desc": "椰子可以在海里漂几个月，跨越大洋到别的小岛生根发芽。"
+          },
+          {
+            "title": "无毛椰子",
+            "desc": "人工培育的香水椰子外皮是绿色的，没有厚厚的棕色纤维层。"
+          },
+          {
+            "title": "超高产量",
+            "desc": "一棵成年椰子树每年能结60到100个椰子，可以结七八十年。"
+          }
+        ]
+      }
+    ],
+    "caption": "椰子是热带海边最神奇的果实，穿着三层防水铠甲，能漂洋过海跨越大洋寻找新家。它不仅清甜好喝，还能做成零食、餐具、护肤品，是海边居民人人喜爱的全能小宝藏，藏着超多你想不到的趣味小秘密。"
+  }
+}

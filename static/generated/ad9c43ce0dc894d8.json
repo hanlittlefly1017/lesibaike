@@ -1,0 +1,91 @@
+{
+  "id": "ad9c43ce0dc894d8",
+  "imageUrl": "/static/generated/ad9c43ce0dc894d8.png",
+  "caption": "旗鱼是公认的海洋游泳冠军，最快游速堪比高速公路行驶的汽车。标志性的帆状背鳍、流线型身体和尖长嘴部都是它的速度秘密武器，它们常成群在热带海域捕猎，生长速度极快，是海洋里当之无愧的闪电猎手。",
+  "parentId": null,
+  "parentClick": null,
+  "initialQuery": "旗鱼",
+  "tab": "look",
+  "lang": "zh",
+  "topicInfo": {
+    "title": "旗鱼",
+    "en_title": "Sailfish",
+    "subtitle": "海洋里的游泳冠军",
+    "summary": "海洋最快鱼类，背鳍似帆游速极快",
+    "tabs": [
+      {
+        "key": "look",
+        "label": "身体小秘密",
+        "emoji": "🔍",
+        "visual_description": "A vibrant hyper-realistic illustration of an adult sailfish gliding in bright turquoise shallow ocean water, sunbeams piercing the surface to cast dappled golden light on its silvery blue scaled body, long pointed rostrum, and huge furled navy blue sail-like dorsal fin dotted with tiny white spots. Thin white labeled callout lines point to 4 key parts: sharp bill, streamlined torso, retractable pelvic fins, and a close-up inset magnifying tiny smooth overlapping scales that reduce water resistance. Background has soft blurry small silver fish schools, warm sunny color tone, no messy elements.",
+        "features": [
+          {
+            "title": "长矛嘴巴",
+            "desc": "尖尖的长嘴能劈开水流减少阻力，还能轻松戳晕猎物。"
+          },
+          {
+            "title": "帆状背鳍",
+            "desc": "展开比身体还高，快速游泳时会收起减阻，求偶示威时才完全展开。"
+          },
+          {
+            "title": "流线身体",
+            "desc": "光滑的纺锤形身体没有多余凸起，紧实肌肉是天生的游泳配置。"
+          },
+          {
+            "title": "超滑鱼鳞",
+            "desc": "细密硬鳞表面覆有黏液，能把水的摩擦力降到最低。"
+          }
+        ]
+      },
+      {
+        "key": "speed",
+        "label": "速度大揭秘",
+        "emoji": "🚀",
+        "visual_description": "Dynamic action illustration of a sailfish leaping out of deep blue ocean water at full speed, creating a large frothy white V-shaped wake trailing behind it, tiny water droplets sparkling in mid-air against a bright orange sunset sky. A speedometer graphic overlay on the bottom right shows a needle pointing to 110km/h, and a side-by-side comparison inset shows a running cheetah (100km/h) and sailing speedboat (80km/h) to highlight the sailfish's extreme speed. Cool blue and warm orange contrast tone, sharp motion blur on the tail to show movement, clean composition.",
+        "features": [
+          {
+            "title": "每秒游30米",
+            "desc": "最快速度可达110公里每小时，比百米飞人快10倍还多。"
+          },
+          {
+            "title": "爆发力超强",
+            "desc": "尾巴甩一次就能产生巨大推力，短距离冲刺能秒杀所有海洋生物。"
+          },
+          {
+            "title": "长距离耐力好",
+            "desc": "能以30公里每小时的速度连续游十几个小时不休息。"
+          },
+          {
+            "title": "捕鱼小能手",
+            "desc": "高速冲进鱼群挥舞长嘴，几下就能戳晕好几条小鱼当食物。"
+          }
+        ]
+      },
+      {
+        "key": "life",
+        "label": "海里酷生活",
+        "emoji": "🌊",
+        "visual_description": "Warm tone wide shot illustration of 3 sailfish hunting a sardine school in tropical sunlit ocean 20 meters below the surface, with bright coral reef patches in the far background and small floating plankton particles glowing softly in the water. A cutaway box in the top left shows a tiny 5cm long baby sailfish with an oversized dorsal fin, next to a human thumb for size comparison. Soft diffused sunlight from above, rich blue and green color palette, friendly cute style suitable for kids, no scary elements.",
+        "features": [
+          {
+            "title": "热带常住民",
+            "desc": "喜欢待在温暖的热带和亚热带上层海域，很少去寒冷的深海。"
+          },
+          {
+            "title": "集体打猎爱好者",
+            "desc": "经常几只旗鱼组队围捕鱼群，配合默契捕猎效率超高。"
+          },
+          {
+            "title": "宝宝超迷你",
+            "desc": "刚孵化的小旗鱼只有几毫米长，一年就能长到1米多长。"
+          },
+          {
+            "title": "天敌很少",
+            "desc": "除了虎鲸、大白鲨这类顶级捕食者，几乎没动物能追上成年旗鱼。"
+          }
+        ]
+      }
+    ],
+    "caption": "旗鱼是公认的海洋游泳冠军，最快游速堪比高速公路行驶的汽车。标志性的帆状背鳍、流线型身体和尖长嘴部都是它的速度秘密武器，它们常成群在热带海域捕猎，生长速度极快，是海洋里当之无愧的闪电猎手。"
+  }
+}

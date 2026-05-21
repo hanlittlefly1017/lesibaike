@@ -1,0 +1,13 @@
+{
+  "id": "8de271ac733b4999",
+  "imageUrl": "/static/generated/8de271ac733b4999.png",
+  "caption": "这个知识点打破了“地表最深海沟距地心最近”的普遍认知误区，可帮我们直观理解地球的扁球体形态特征，也为大地测绘、深海勘探、地球物理建模等领域的基础认知校正提供了参考。",
+  "parentId": "7b0c77c5ce029f2d",
+  "parentClick": {
+    "x": 0.4025,
+    "y": 0.8122
+  },
+  "initialQuery": "马里亚纳海沟距离地心有多大的距离？",
+  "tab": "number_facts",
+  "lang": "zh"
+}

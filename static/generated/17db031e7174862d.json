@@ -1,0 +1,91 @@
+{
+  "id": "17db031e7174862d",
+  "imageUrl": "/static/generated/17db031e7174862d.png",
+  "caption": "长得像小铃铛的莲雾是热带专属宝藏水果，蜡质滑溜的表皮下藏着满满清甜汁水，既能直接啃着解暑，也能搭配酸梅粉、做果茶解锁更多吃法。它很少招虫、一年能结多次果，是超省心的健康夏日小零食。",
+  "parentId": null,
+  "parentClick": null,
+  "initialQuery": "莲雾",
+  "tab": "look",
+  "lang": "zh",
+  "topicInfo": {
+    "title": "莲雾魔法图鉴",
+    "en_title": "Magic Illustrated Guide to Wax Apples",
+    "subtitle": "像铃铛的热带清甜水果",
+    "summary": "清甜多汁的夏日魔法小果子",
+    "tabs": [
+      {
+        "key": "look",
+        "label": "放大镜瞅一瞅",
+        "emoji": "🔍",
+        "visual_description": "Central composition shows a plump pinkish-purple wax apple hanging on a branch with tender green leaves, soft golden tropical sunlight casting gentle highlights on its waxy glossy skin. A half-cut wax apple is placed beside it, showing the spongy milky white flesh and tiny black seeds inside. Annotation lines point to the waxy cuticle, flesh, seeds and fruit stem, with a 2x magnified inset showing the tiny wax crystals on the skin. The overall tone is warm pink and light green, with a fresh, dewy texture.",
+        "features": [
+          {
+            "title": "蜡质小外衣",
+            "desc": "莲雾表皮自带天然蜡质，摸起来滑溜溜的，能牢牢锁住水分。"
+          },
+          {
+            "title": "铃铛小造型",
+            "desc": "倒过来长得像小铃铛，顶端的小凹窝就是铃铛的开口呀。"
+          },
+          {
+            "title": "透亮果肉",
+            "desc": "果肉是奶白色海绵状，咬开时会爆出清清凉凉的甜汁水。"
+          },
+          {
+            "title": "迷你小黑籽",
+            "desc": "中间藏着几颗软乎乎的小黑籽，不小心吃了也完全没关系。"
+          }
+        ]
+      },
+      {
+        "key": "taste",
+        "label": "咬一口尝一尝",
+        "emoji": "😋",
+        "visual_description": "Top-down view of a wooden table covered with off-white linen, with a plate of sliced wax apples, a cup of iced wax apple tea, a small bowl of plum powder, and a chubby kid's hand holding a bitten whole wax apple. Warm yellow ambient light makes the fruit look extra juicy. Annotation lines mark four eating methods: raw, with plum powder, in salad, in fruit tea, with a close-up inset of juice oozing from the bitten part. The tone is warm orange and milky white, full of summer freshness.",
+        "features": [
+          {
+            "title": "直接啃超爽",
+            "desc": "洗干净直接咬，清甜无负担，是夏天解暑的小能手。"
+          },
+          {
+            "title": "蘸酸梅粉绝配",
+            "desc": "撒上一点点酸梅粉，酸甜碰撞的口感会更有层次哦。"
+          },
+          {
+            "title": "做沙拉超清爽",
+            "desc": "切成小块拌进水果沙拉里，脆生生的口感超解腻。"
+          },
+          {
+            "title": "果茶好搭档",
+            "desc": "切片泡进冷泡茶里，会给茶水增加淡淡的清甜味儿。"
+          }
+        ]
+      },
+      {
+        "key": "secret",
+        "label": "小秘密挖一挖",
+        "emoji": "🤫",
+        "visual_description": "Low-angle shot of a tall wax apple tree with clusters of pink wax apples hanging among dense green leaves, dappled sunlight filtering through the leaves. Annotation lines point to the origin mark (Southeast Asia map icon), suitable growth temperature range, natural pest repellent feature, and annual fruiting times. A small inset shows a newly sprouted baby wax apple bud. The overall tone is sky blue and emerald green, with rough tree bark and glossy fruit texture.",
+        "features": [
+          {
+            "title": "原产东南亚",
+            "desc": "莲雾最早长在马来西亚、泰国这些热带地区，特别怕冻。"
+          },
+          {
+            "title": "一年结多次果",
+            "desc": "只要温度够暖和，莲雾树一年最多能结4次果子哦。"
+          },
+          {
+            "title": "自带驱虫buff",
+            "desc": "它的特殊气味很少招虫子，基本不用打农药超健康。"
+          },
+          {
+            "title": "和莲没关系",
+            "desc": "虽然叫莲雾，但它和莲花没有关系，名字是音译来的哦。"
+          }
+        ]
+      }
+    ],
+    "caption": "长得像小铃铛的莲雾是热带专属宝藏水果，蜡质滑溜的表皮下藏着满满清甜汁水，既能直接啃着解暑，也能搭配酸梅粉、做果茶解锁更多吃法。它很少招虫、一年能结多次果，是超省心的健康夏日小零食。"
+  }
+}

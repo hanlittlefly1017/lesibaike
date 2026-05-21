@@ -1,0 +1,91 @@
+{
+  "id": "b09662d318ac87b2",
+  "imageUrl": "/static/generated/b09662d318ac87b2.png",
+  "caption": "作为古埃及最负盛名的文明符号，金字塔的建造凝聚了数千年前人类的惊人智慧。从选址测绘、石料运输到逐层搭建，古埃及人用有限的工具完成了这项让世人惊叹的超级工程，也留下了诸多待解的趣味谜题。",
+  "parentId": null,
+  "parentClick": null,
+  "initialQuery": "金字塔是怎么建造的",
+  "tab": "preparation",
+  "lang": "zh",
+  "topicInfo": {
+    "title": "金字塔建造奥秘",
+    "en_title": "How Pyramids Were Built",
+    "subtitle": "探秘古埃及超级工程",
+    "summary": "古埃及人靠智慧完成的宏伟工程",
+    "tabs": [
+      {
+        "key": "preparation",
+        "label": "开工小秘密",
+        "emoji": "🗺️",
+        "visual_description": "The illustration shows a sun-drenched Nile river bank in ancient Egypt, with warm golden sunlight casting soft long shadows on sand-yellow ground. A group of Egyptian surveyors in white linen robes hold knotted measuring ropes and sundials, with callout lines and magnified insets: one close-up of rope knot spacing marked with length units, another of sundial shadow labeled 'orientation reference'. Pale blue Nile water flows on the left, a distant limestone quarry on the desert plateau is marked with a callout. Textured sand, smooth linen fabric and matte stone samples create a vivid, kid-friendly visual.",
+        "features": [
+          {
+            "title": "选址超讲究",
+            "desc": "要选在尼罗河西岸高地，不会被洪水淹没，还对准北极星方向。"
+          },
+          {
+            "title": "石料精挑选",
+            "desc": "外壳用质地均匀的纯白色石灰岩，内部用坚硬花岗岩，结实又美观。"
+          },
+          {
+            "title": "测绘高精度",
+            "desc": "古埃及人用绳子、日晷测方向和长度，误差比指甲盖还小。"
+          },
+          {
+            "title": "工人有报酬",
+            "desc": "干活的不是奴隶，是领工资的工匠和农民，农闲时来做工。"
+          }
+        ]
+      },
+      {
+        "key": "construction",
+        "label": "搬石小妙招",
+        "emoji": "🪨",
+        "visual_description": "This vibrant illustration depicts a busy pyramid construction site at noon, with bright sunlight bouncing off pale limestone blocks. Teams of workers pull large stone blocks on smooth wooden sleds along a sloped mud-brick ramp, with a magnified inset showing workers pouring water under the sled to reduce friction. Callout lines mark the ramp angle, block lifting levers, and a partially finished pyramid layer in the background. Warm terracotta and sand tones dominate, with pops of blue from workers' kilts, clear texture of wet mud, rough stone and polished wood make the scene lively.",
+        "features": [
+          {
+            "title": "滑道省力气",
+            "desc": "在路面铺湿沙或者木滑道，拉石头能省一半力气，比轮子还好用。"
+          },
+          {
+            "title": "斜坡往上运",
+            "desc": "围着金字塔搭长长的斜坡，建多高桥就搭多高，顺着坡拉石头上去。"
+          },
+          {
+            "title": "接缝超紧密",
+            "desc": "每块石头都磨得平平整整，缝隙小到插不进去一张薄刀片。"
+          },
+          {
+            "title": "逐层来搭建",
+            "desc": "从底层开始往上逐层垒石头，每层都对齐校准才搭下一层。"
+          }
+        ]
+      },
+      {
+        "key": "completion",
+        "label": "完工冷知识",
+        "emoji": "✨",
+        "visual_description": "The illustration shows the fully completed Great Pyramid of Giza at sunset, with glowing golden light hitting its polished white limestone outer layer, creating a dazzling reflection. A cutaway section on the right side reveals the internal structure: king's chamber, queen's chamber, and ascending passage, each marked with clear callout lines. A small magnified inset shows the golden capstone at the very top, carved with hieroglyphs. Soft purple twilight sky in the background, smooth stone texture, warm golden and cool purple tones contrast beautifully, suitable for kids to understand internal structure.",
+        "features": [
+          {
+            "title": "尖顶会发光",
+            "desc": "最顶端贴了金箔，太阳一照就闪闪发光，几十公里外都能看见。"
+          },
+          {
+            "title": "外层白如雪",
+            "desc": "原本外层铺满打磨光滑的白石灰岩，后来地震脱落得所剩无几。"
+          },
+          {
+            "title": "建造周期长",
+            "desc": "最大的胡夫金字塔用了2万多工人，花了整整20年才建好。"
+          },
+          {
+            "title": "天文巧设计",
+            "desc": "四个角刚好对准东南西北，方向误差还不到1度，超精准。"
+          }
+        ]
+      }
+    ],
+    "caption": "作为古埃及最负盛名的文明符号，金字塔的建造凝聚了数千年前人类的惊人智慧。从选址测绘、石料运输到逐层搭建，古埃及人用有限的工具完成了这项让世人惊叹的超级工程，也留下了诸多待解的趣味谜题。"
+  }
+}

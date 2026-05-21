@@ -1,0 +1,91 @@
+{
+  "id": "7b0c77c5ce029f2d",
+  "imageUrl": "/static/generated/7b0c77c5ce029f2d.png",
+  "caption": "很多人以为马里亚纳海沟是地表距地心最近的位置，实际上它到地心约6366公里，比珠峰峰顶近21公里，却比北极点远9公里。地球本身是扁球体，这才是不同地点地心距离差异的核心原因，海沟11公里的深度在地球半径面前格外渺小。",
+  "parentId": null,
+  "parentClick": null,
+  "initialQuery": "马里亚纳海沟距离地心有多大的距离？",
+  "tab": "number_facts",
+  "lang": "zh",
+  "topicInfo": {
+    "title": "马里亚纳海沟距地心距离",
+    "en_title": "Distance from Mariana Trench to Earth's Core",
+    "subtitle": "探深海最深处的地心距离",
+    "summary": "约6366公里，比珠峰到地心更近",
+    "tabs": [
+      {
+        "key": "number_facts",
+        "label": "数字小秘密",
+        "emoji": "🔢",
+        "visual_description": "A vertical cross-section illustration of the Earth, with the Mariana Trench marked on the Pacific Ocean surface, and a glowing white annotation line stretching from the trench to the golden glowing core, marked with \"6366 km\". Mount Everest is marked on the continental crust on the other side with a smaller annotation line showing \"6387 km\". The ocean is deep cobalt blue, the mantle is warm tangerine, the outer core is molten metallic orange, the inner core is bright golden yellow. Soft light radiates outward from the core, and a small magnified inset shows the tiny Fendouzhe submersible resting at the trench bottom.",
+        "features": [
+          {
+            "title": "总距离数值",
+            "desc": "马里亚纳海沟最深处到地心约6366公里，是地表距地心较近的位置之一。"
+          },
+          {
+            "title": "对比珠峰高度",
+            "desc": "珠穆朗玛峰峰顶到地心约6387公里，比海沟到地心远了整整21公里。"
+          },
+          {
+            "title": "距离差原因",
+            "desc": "地球是扁球体，赤道半径比极半径多21公里，这是距离差的核心原因。"
+          },
+          {
+            "title": "测量方法",
+            "desc": "科学家通过地震波探测、卫星遥感等技术，测算出了精准的地心距离数值。"
+          }
+        ]
+      },
+      {
+        "key": "deep_sea_adventure",
+        "label": "深海探险记",
+        "emoji": "🤿",
+        "visual_description": "A vertical layered illustration of the ocean from sea surface to the Mariana Trench. The top layer is bright cyan blue with a scientific research vessel floating on it, below are different depth zones with cartoon sea creatures like anglerfish, jellyfish and amphipods. The deepest part is dark indigo, with the Fendouzhe submersible turning on cold white searchlights, an annotation line marks the trench depth as \"11 km\". A small side box visualizes the proportion of 11 km to the 6366 km total distance to core, using a tiny bar next to a long bar. Light dims gradually from top to bottom, seawater is semi-transparent.",
+        "features": [
+          {
+            "title": "海沟本身深度",
+            "desc": "马里亚纳海沟最深处约11公里，还不到到地心总距离的0.2%哦。"
+          },
+          {
+            "title": "深潜器打卡",
+            "desc": "我国的奋斗者号已经成功坐底马里亚纳海沟，带回了珍贵的深海样本。"
+          },
+          {
+            "title": "超高水压",
+            "desc": "海沟底部的水压是大气压的1100倍，相当于2000头大象踩在你背上。"
+          },
+          {
+            "title": "奇特生物",
+            "desc": "海沟里生活着耐压的狮子鱼、短脚双眼钩虾等生物，完全不怕超高水压。"
+          }
+        ]
+      },
+      {
+        "key": "cool_trivia",
+        "label": "还有更酷的",
+        "emoji": "✨",
+        "visual_description": "A playful segmented road illustration showing the path from Mariana Trench to Earth's core. Each segment is colored with soft pastel hues: 30 km thick crust in light gray with rock icons, 2900 km mantle in peach with magma bubbles, 2266 km outer core in bright orange with liquid metal ripples, 1170 km inner core in golden yellow with crystal patterns. Each segment has a cute annotation label showing its length, small cartoon arrows point towards the core at the end of the road. Soft flat cartoon lighting, bright and cheerful color palette.",
+        "features": [
+          {
+            "title": "地壳占比极低",
+            "desc": "海沟下方的地壳厚度只有约30公里，剩下的距离全是地幔和地核哦。"
+          },
+          {
+            "title": "最近的点在哪",
+            "desc": "地表距地心最近的点是北极点，约6357公里，比海沟还近9公里。"
+          },
+          {
+            "title": "穿越要多久",
+            "desc": "如果开时速100公里的车往地心走，要连续开63个多小时才能到。"
+          },
+          {
+            "title": "地心温度",
+            "desc": "地心的温度高达6000℃，比太阳表面的温度还要高哦。"
+          }
+        ]
+      }
+    ],
+    "caption": "很多人以为马里亚纳海沟是地表距地心最近的位置，实际上它到地心约6366公里，比珠峰峰顶近21公里，却比北极点远9公里。地球本身是扁球体，这才是不同地点地心距离差异的核心原因，海沟11公里的深度在地球半径面前格外渺小。"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "2047d6206e9e92ff",
+  "imageUrl": "/static/generated/2047d6206e9e92ff.png",
+  "caption": "看似平常的蓝天藏着奇妙的光学魔法~阳光穿过大气层时，波长更短的蓝光会被空气分子四处散射，就成了我们看到的蓝色。不同时段的天空颜色变化、在家就能做的小实验，都能帮你直观理解这个有趣的科学知识哦。",
+  "parentId": null,
+  "parentClick": null,
+  "initialQuery": "为什么天空是蓝色的",
+  "tab": "light-secret",
+  "lang": "zh",
+  "topicInfo": {
+    "title": "为什么天空是蓝色的",
+    "en_title": "Why Is the Sky Blue",
+    "subtitle": "蓝天的光学小魔法",
+    "summary": "太阳光散射使天空呈现蓝色",
+    "tabs": [
+      {
+        "key": "light-secret",
+        "label": "光的小秘密",
+        "emoji": "💡",
+        "visual_description": "A whimsical cross-section illustration of sunlight traveling through Earth's atmosphere against soft pastel blue background. Golden sun rays split into tiny red, orange, blue wavelength particles, with fuzzy cartoon air molecules bumping into shorter blue wavelengths to make them scatter in all directions. Warm golden beams emit from the top left, soft glow surrounds scattered blue particles, thin white label lines point to each element with tiny text markers. The overall tone is bright and cheerful, fit for children's reading.",
+        "features": [
+          {
+            "title": "阳光是彩色的哦",
+            "desc": "太阳光其实是红橙黄绿青蓝紫七种颜色的光混合而成的。"
+          },
+          {
+            "title": "蓝光跑的最散",
+            "desc": "蓝色光的波长更短，碰到空气里的小分子就会四处散开。"
+          },
+          {
+            "title": "长波光直接落地",
+            "desc": "波长更长的红橙色光不容易被散射，会直接跑到地面上。"
+          },
+          {
+            "title": "入眼的就是蓝光",
+            "desc": "四散的蓝光进到我们的眼睛里，所以看到的天空就是蓝色的。"
+          }
+        ]
+      },
+      {
+        "key": "sky-change",
+        "label": "天空变变变",
+        "emoji": "🌅",
+        "visual_description": "A horizontal split-screen illustration showing 3 sky scenes side by side: bright blue noon sky, pink-orange sunset sky, indigo night sky with twinkling stars. Each section has cartoon callouts pointing to the thickness of air layers sunlight passes through, and remaining light wavelengths in each scene. Soft gradient transitions between sections, warm glow for sunset, cool glow for noon, tiny sparkling star elements for night. Label lines mark sunlight travel distance in each scenario, tone is dreamy and vivid.",
+        "features": [
+          {
+            "title": "中午天最蓝",
+            "desc": "中午太阳离得近，阳光穿过的空气层薄，散射的蓝光最多。"
+          },
+          {
+            "title": "傍晚变橙红",
+            "desc": "傍晚阳光斜着走，穿过的空气层厚，蓝光散没了只剩红橙色。"
+          },
+          {
+            "title": "阴天是灰白",
+            "desc": "阴天云层厚，所有光都被云层散射混合，就变成灰白色。"
+          },
+          {
+            "title": "太空是黑色",
+            "desc": "太空里没有空气分子散射光，所以哪怕有太阳也是黑漆漆的。"
+          }
+        ]
+      },
+      {
+        "key": "diy-game",
+        "label": "亲手做一做",
+        "emoji": "🧪",
+        "visual_description": "A cute kid-friendly kitchen experiment scene: a clear glass jar filled with water mixed with a tiny bit of milk, placed on a white wooden table. A small white flashlight shines from the left side of the jar, the side of the jar shows pale blue, the light coming out from the right end looks orange-pink. Label lines point to milk particles (simulating air molecules), blue scattered light, orange transmitted light. Soft warm table lamp light from above, bright playful tone, the jar has tiny cartoon stickers on the side.",
+        "features": [
+          {
+            "title": "材料超简单",
+            "desc": "只需要准备透明玻璃杯、清水、少量牛奶和手电筒就可以啦。"
+          },
+          {
+            "title": "步骤超容易",
+            "desc": "往杯子倒满清水，加1-2滴牛奶搅匀，关掉房间的灯就行。"
+          },
+          {
+            "title": "看神奇现象",
+            "desc": "用手电筒从杯子侧面照，你会看到杯侧泛淡蓝，对面光是橙红。"
+          },
+          {
+            "title": "原理都一样",
+            "desc": "牛奶小颗粒就像空气分子，散射蓝光，剩下的光和晚霞同色哦。"
+          }
+        ]
+      }
+    ],
+    "caption": "看似平常的蓝天藏着奇妙的光学魔法~阳光穿过大气层时，波长更短的蓝光会被空气分子四处散射，就成了我们看到的蓝色。不同时段的天空颜色变化、在家就能做的小实验，都能帮你直观理解这个有趣的科学知识哦。"
+  }
+}

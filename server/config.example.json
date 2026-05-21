@@ -1,0 +1,11 @@
+{
+  "llmProvider": "deepseek",
+  "llmApiKey": "sk-your-llm-api-key",
+  "llmBaseUrl": "https://api.deepseek.com/v1",
+  "llmModel": "deepseek-chat",
+  "openaiApiKey": "sk-your-openai-api-key",
+  "imageBaseUrl": "",
+  "imageModel": "gpt-image-1",
+  "imageResolution": "2k",
+  "imageQuality": "medium"
+}

@@ -1,0 +1,91 @@
+{
+  "id": "ddee6f9e5cb5392d",
+  "imageUrl": "/static/generated/ddee6f9e5cb5392d.png",
+  "caption": "椰子是热带海岛送给小朋友的惊喜礼物，它既能当天然饮品和食材，还能漂洋过海寻找新的生长地，从日常美食到手作玩具全身上下没有一处浪费，下次喝椰汁的时候，不妨仔细观察下这个藏满惊喜的小果实哦。",
+  "parentId": null,
+  "parentClick": null,
+  "initialQuery": "椰子",
+  "tab": "structure",
+  "lang": "zh",
+  "topicInfo": {
+    "title": "椰子",
+    "en_title": "Coconut",
+    "subtitle": "热带海岛的魔法果实",
+    "summary": "全身上下都有用的热带果实",
+    "tabs": [
+      {
+        "key": "structure",
+        "label": "剥开瞧瞧",
+        "emoji": "🥥",
+        "visual_description": "A vertical cross-section of a coconut placed on sun-warmed beach sand, with soft golden palm leaf shadows dappled across it. The layers are clearly shown: rough brown fibrous husk, hard woody dark brown shell, thin papery testa, thick creamy white coconut meat, and clear translucent coconut water in the hollow core. Bright lime green callout lines point to each layer with tiny readable labels, a small magnified inset next to the coconut water shows suspended mineral particles. The warm yellow-green tone highlights the texture of each part, making it vivid and easy to recognize.",
+        "features": [
+          {
+            "title": "三层防护外壳",
+            "desc": "椰子有纤维厚皮、硬壳、薄皮三层防护，摔落、泡海水都不会伤到内部种子。"
+          },
+          {
+            "title": "自带清甜饮用水",
+            "desc": "未成熟的椰子里装满清透椰汁，是椰树给种子储存的营养液，富含电解质。"
+          },
+          {
+            "title": "奶白椰肉超百搭",
+            "desc": "成熟后椰肉变厚变糯，可直接吃，也能榨椰奶、做椰子糖、煮椰子饭。"
+          },
+          {
+            "title": "硬壳是天然容器",
+            "desc": "晒干的椰壳坚硬防水，能做成碗、勺子，还能雕刻成可爱的小摆件。"
+          }
+        ]
+      },
+      {
+        "key": "growth",
+        "label": "长大日记",
+        "emoji": "🌴",
+        "visual_description": "A horizontal timeline illustration against a bright turquoise tropical sky background, showing 4 coconut growth stages from left to right. First: tiny white coconut flowers clustered on a palm inflorescence, second: fist-sized bright green young coconut, third: full-sized mature green coconut hanging on a 20m tall palm branch, fourth: dry brown coconut floating on shallow sea water. Soft dotted lines connect each stage, with small cute number icons marking the months each stage takes. The vibrant green and blue color palette feels fresh and energetic, with detailed textures of petals, smooth young skin, and rough mature husk.",
+        "features": [
+          {
+            "title": "长在超高空",
+            "desc": "椰子挂在20米高的椰树顶端，成熟后才会自然掉落，路过椰树林要注意安全哦。"
+          },
+          {
+            "title": "会漂洋过海",
+            "desc": "椰子外皮的纤维充满空气，能浮在海面上飘数月，飘到新海岛就能生根发芽。"
+          },
+          {
+            "title": "一年才成熟",
+            "desc": "从开花到长出可食用的椰子需要整整12个月，阳光越充足的地方椰子越甜。"
+          },
+          {
+            "title": "一颗能长树",
+            "desc": "只要落在温暖湿润的沙地上，椰子自带的养分足够支撑小芽长成大椰树。"
+          }
+        ]
+      },
+      {
+        "key": "fun_uses",
+        "label": "花样玩法",
+        "emoji": "🎉",
+        "visual_description": "A cheerful flat lay on a natural woven rattan mat, with various coconut products arranged in a loose circle: a bowl of wobbly coconut jelly topped with mango chunks, a glass of iced coconut milk with a paper straw, a hand-painted coconut shell bowl, a coconut shell wind chime with small seashell pendants, a bar of milky white coconut soap, and a plate of golden crispy coconut chips. Soft warm indoor lighting makes all items look inviting, each has a tiny cute speech bubble next to it with a tiny icon of its usage. A small child's hand reaching from the edge to grab a coconut chip adds a playful vibe.",
+        "features": [
+          {
+            "title": "解暑小能手",
+            "desc": "冰过的鲜椰汁清甜降温，挖出来的椰肉加冰打成沙冰，比冰淇淋还清爽。"
+          },
+          {
+            "title": "美食好搭档",
+            "desc": "椰子鸡、椰奶冻、椰子糕，热带菜系里几乎一半的美食都有椰子的影子。"
+          },
+          {
+            "title": "手作好材料",
+            "desc": "吃完的椰壳洗干净，可以做成存钱罐、小风铃，画上图案就是独一无二的礼物。"
+          },
+          {
+            "title": "护肤小秘密",
+            "desc": "椰肉榨出的椰子油可以涂皮肤防干裂，还能护理头发，让头发变得顺滑有光泽。"
+          }
+        ]
+      }
+    ],
+    "caption": "椰子是热带海岛送给小朋友的惊喜礼物，它既能当天然饮品和食材，还能漂洋过海寻找新的生长地，从日常美食到手作玩具全身上下没有一处浪费，下次喝椰汁的时候，不妨仔细观察下这个藏满惊喜的小果实哦。"
+  }
+}

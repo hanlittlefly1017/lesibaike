@@ -1,0 +1,13 @@
+{
+  "id": "0b53c45cf4b39e31",
+  "imageUrl": "/static/generated/0b53c45cf4b39e31.png",
+  "caption": "火箭分级是航天运载的核心技术之一，采用燃尽即抛的设计及时丢弃无用结构、削减无效载荷，可大幅提升火箭运力上限，是人类突破地球引力束缚、开展深空探测等航天活动的重要技术支撑。",
+  "parentId": "6a853490b6e63dc6",
+  "parentClick": {
+    "x": 0.4586,
+    "y": 0.8808
+  },
+  "initialQuery": "火箭的结构是什么样的",
+  "tab": "full_scan",
+  "lang": "zh"
+}

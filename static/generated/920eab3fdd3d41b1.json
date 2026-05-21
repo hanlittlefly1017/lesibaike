@@ -1,0 +1,13 @@
+{
+  "id": "920eab3fdd3d41b1",
+  "imageUrl": "/static/generated/920eab3fdd3d41b1.png",
+  "caption": "火箭分级结构是航天领域的核心基础技术，它通过主动抛弃燃尽燃料的空箭体削减无效死重，突破了单级火箭难以逾越的引力壁垒，大幅提升有效载荷运力上限，是人类开展深空探索、轨道航天器部署的核心前提。",
+  "parentId": "d2c382e21e703ea7",
+  "parentClick": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "initialQuery": "火箭的结构是什么样的",
+  "tab": "full_scan",
+  "lang": "zh"
+}

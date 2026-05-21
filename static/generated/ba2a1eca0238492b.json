@@ -1,0 +1,13 @@
+{
+  "id": "ba2a1eca0238492b",
+  "imageUrl": "/static/generated/ba2a1eca0238492b.png",
+  "caption": "这是多级火箭的级间分离结构，该设计破解了单级火箭燃料占比过高、无法达到入轨速度的瓶颈，通过抛离燃尽的空箭体减重，大幅提升载荷投送效率，是人类突破地球引力、开展航天活动的核心技术支撑。",
+  "parentId": "eb25090ea4a02996",
+  "parentClick": {
+    "x": 0.7613,
+    "y": 0.8319
+  },
+  "initialQuery": "火箭的结构是什么样的",
+  "tab": "full_scan",
+  "lang": "zh"
+}
