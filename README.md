@@ -79,6 +79,33 @@ User Input → Streaming Text Reply → Deep Explore (click button)
 3. **Illustration**: Each tab generates a full scientific illustration via image API
 4. **Drill-down**: Click any region of the image to zoom in and get a detailed sub-illustration
 
+## Interaction Details / 交互细节
+
+### User flow / 用户流程
+
+1. **输入问题** → 进入文本回复页，LLM 以打字机效果逐字流式输出回答
+2. **文本回复完成后** → 显示相关视频推荐，同时后台静默预生成深度探索内容（topic + 首图）
+3. **点击"深度探索"按钮** → 打开浮层面板，浮层外区域模糊处理；若后台已预生成完毕则立即展示
+4. **浮层内** → 顶部 tab 切换不同视角，右侧边栏显示当前 tab 所有已生成的页面缩略图
+5. **点击图片任意区域** → 生成该局部区域的放大详解图，新图出现在右侧历史中
+
+### Key rules / 核心规则
+
+| Rule | Description |
+|------|-------------|
+| **点击空白返回** | 图片生成过程中，点击浮层外的模糊区域（或浮层内的 loading 蒙层）可立即返回文本页，生成在后台继续，完成后图片出现在右侧历史中 |
+| **点击区域缓存** | 点击图片生成子页面时，若点击位置与历史记录距离 ≤ 8%（归一化坐标），直接复用之前的结果，不重复生成 |
+| **预生成机制** | 文本回复完毕后自动在后台预生成 topic 信息和首张科普图，用户点击"深度探索"时可即时展示 |
+| **本地缓存** | 所有生成的图片和元数据保存在 `static/generated/`，相同问题再次访问直接读取缓存（毫秒级） |
+| **引导动效** | "深度探索"按钮带有脉冲光圈 + 手指动画提示，相关视频旁有文案引导，降低用户认知成本 |
+
+### Navigation / 导航
+
+- **返回按钮（←）** — 在深度探索历史中后退
+- **前进按钮（→）** — 在深度探索历史中前进
+- **重置** — 回到首页
+- **品牌 logo** — 点击回到首页
+
 ## Project Structure / 项目结构
 
 ```
